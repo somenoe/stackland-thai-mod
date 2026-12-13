@@ -15,6 +15,7 @@ unity/Obj/
 unity/Logs/
 unity/UserSettings/
 *.csproj
+!/src/StacklandsThaiFont/StacklandsThaiFont.csproj
 *.sln
 mod/*.manifest
 mod/mod

@@ -18,7 +18,11 @@ namespace StacklandsThaiFont
             {
                 _harmony = new Harmony("stacklands_thai");
                 _harmony.PatchAll(typeof(ThaiFontMod).Assembly);
-                Logger.Log("[StacklandsThai] Patched GameScreen.KnowledgeMatchesSearch for Thai search.");
+                foreach (TMP_Text text in Resources.FindObjectsOfTypeAll<TMP_Text>())
+                {
+                    ThaiMarkRendering.Attach(text);
+                }
+                Logger.Log("[StacklandsThai] Patched Thai search and stacked mark rendering.");
             }
             catch (Exception ex)
             {
@@ -83,6 +87,81 @@ namespace StacklandsThaiFont
                 if (!existing.fallbackFontAssetTable.Contains(thaiFont))
                 {
                     existing.fallbackFontAssetTable.Add(thaiFont);
+                }
+            }
+        }
+
+        [HarmonyPatch]
+        private static class ThaiMarkRendering
+        {
+            private static IEnumerable<System.Reflection.MethodBase> TargetMethods()
+            {
+                yield return AccessTools.DeclaredMethod(typeof(TextMeshProUGUI), "OnEnable");
+                yield return AccessTools.DeclaredMethod(typeof(TextMeshPro), "OnEnable");
+            }
+
+            private static void Postfix(TMP_Text __instance) => Attach(__instance);
+
+            internal static void Attach(TMP_Text text)
+            {
+                text.OnPreRenderText -= StackAboveMarks;
+                text.OnPreRenderText += StackAboveMarks;
+            }
+
+            private static bool IsAboveMark(char c) =>
+                c == '\u0E31' || (c >= '\u0E34' && c <= '\u0E37') || (c >= '\u0E47' && c <= '\u0E4E');
+
+            private static bool CanStack(in TMP_CharacterInfo mark, in TMP_CharacterInfo support) =>
+                support.isVisible && mark.lineNumber == support.lineNumber && mark.fontAsset == support.fontAsset;
+
+            private static float InkHeight(in TMP_CharacterInfo glyph) => glyph.textElement.glyph.metrics.height * glyph.scale;
+
+            // The ink and padded SDF quad share a vertical midpoint.
+            private static float CenterY(in TMP_CharacterInfo glyph) => (glyph.topLeft.y + glyph.bottomLeft.y) * 0.5f;
+
+            private static void StackAboveMarks(TMP_TextInfo info)
+            {
+                const float gapRatio = 0.55f;
+                float previousLift = 0f;
+                for (int i = 1; i < info.characterCount; i++)
+                {
+                    float supportLift = previousLift;
+                    previousLift = 0f;
+                    ref TMP_CharacterInfo mark = ref info.characterInfo[i];
+                    if (!IsAboveMark(mark.character) || !mark.isVisible)
+                        continue;
+
+                    float markHeight = InkHeight(mark);
+                    float markBottom = CenterY(mark) - markHeight * 0.5f;
+                    float lift = 0f;
+                    ref TMP_CharacterInfo previous = ref info.characterInfo[i - 1];
+                    if (IsAboveMark(previous.character) && CanStack(mark, previous))
+                    {
+                        float height = InkHeight(previous);
+                        // Thin vowels like sara i still need clearance for a taller mark.
+                        float gap = Math.Max(height, markHeight) * gapRatio;
+                        lift = CenterY(previous) + supportLift + height * 0.5f + gap - markBottom;
+                    }
+
+                    // In น้ำ the nikhahit is part of the following sara am glyph.
+                    // Its top supplies the clearance without splitting the glyph or changing text indices.
+                    if (mark.character >= '\u0E48' && mark.character <= '\u0E4B' && i + 1 < info.characterCount)
+                    {
+                        ref TMP_CharacterInfo next = ref info.characterInfo[i + 1];
+                        if (next.character == '\u0E33' && CanStack(mark, next))
+                        {
+                            float amTop = CenterY(next) + InkHeight(next) * 0.5f;
+                            lift = Math.Max(lift, amTop + markHeight * gapRatio - markBottom);
+                        }
+                    }
+
+                    if (lift <= 0f)
+                        continue;
+
+                    Vector3[] vertices = info.meshInfo[mark.materialReferenceIndex].vertices;
+                    for (int vertex = mark.vertexIndex; vertex < mark.vertexIndex + 4; vertex++)
+                        vertices[vertex].y += lift;
+                    previousLift = lift;
                 }
             }
         }

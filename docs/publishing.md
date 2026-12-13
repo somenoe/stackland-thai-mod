@@ -58,6 +58,7 @@ Subscribe to **[Stacklands New Language Loader](https://steamcommunity.com/share
 
 - [ ] No missing glyph boxes (`□`) appear on menus, cards, quests, or tooltips.
 - [ ] Thai vowels and tone marks (`่ ้ ๊ ๋ ั ิ ี ึ ื ุ ู`) are not clipped above or below lines.
+- [ ] Stacked Thai marks are distinct: `พื้นฐาน` and `เนื้อย่าง` (`้` above `ื`), `สิทธิ์` (`์` above `ิ`), `ปลิ้น` (`้` above `ิ`), `กี่` (`่` above `ี`), and `น้ำ` (`้` above the dot in `ำ`).
 - [ ] Card titles, descriptions, and button labels fit cleanly without awkward overflow.
 - [ ] Placeholders and rich-text tags (`[count]`, `<one>/<other>`, `<color=...>`, etc.) render properly with no raw markup leaked to the UI.
 - [ ] Check `Player.log` for mod loading, TSV parsing, or AssetBundle errors:
