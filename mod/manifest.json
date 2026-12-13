@@ -3,7 +3,7 @@
   "name": "Thai Language (ภาษาไทย)",
   "assembly": "StacklandsThaiFont.dll",
   "author": "somenoe",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Open-source Thai language pack for Stacklands with bundled Kanit font.",
   "dependencies": [
     "Stacklands_NewLanguageLoader"
