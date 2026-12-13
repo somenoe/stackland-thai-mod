@@ -1,5 +1,7 @@
 # Build output
 dist/
+src/*/bin/
+src/*/obj/
 
 # Python
 __pycache__/

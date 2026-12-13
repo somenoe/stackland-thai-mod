@@ -1,7 +1,5 @@
 {
   "ColumnLanguageName": "Thai",
   "UnityLanguage": "Thai",
-  "NativeDisplayName": "ภาษาไทย",
-  "FontBundleFile": "kanit_thai.bundle",
-  "FontUnityAssetPath": "assets/fonts/kanit-regular sdf.asset"
+  "NativeDisplayName": "ภาษาไทย"
 }
