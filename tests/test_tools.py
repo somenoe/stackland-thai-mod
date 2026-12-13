@@ -193,8 +193,8 @@ class TestBuildMod(unittest.TestCase):
                 json.dumps({"id": "stacklands_thai", "version": "0.1.0"}),
                 encoding="utf-8",
             )
-            (mod_dir / "language_info.json").write_text(
-                json.dumps({"LanguageName": "ภาษาไทย", "ColumnName": "Thai"}),
+            (mod_dir / "add-language-info.json").write_text(
+                json.dumps({"ColumnLanguageName": "Thai", "NativeDisplayName": "ภาษาไทย"}),
                 encoding="utf-8",
             )
 
@@ -211,7 +211,7 @@ class TestBuildMod(unittest.TestCase):
             self.assertEqual(summary["fallbacks"], 1)
 
             self.assertTrue((out_dir / "manifest.json").exists())
-            self.assertTrue((out_dir / "language_info.json").exists())
+            self.assertTrue((out_dir / "add-language-info.json").exists())
             built_tsv = (out_dir / "localization.tsv").read_text(encoding="utf-8").splitlines()
             self.assertEqual(built_tsv[1], "label_play\tMenu\tPlay\tเล่น")
             # Untranslated row falls back to English in non-strict mode

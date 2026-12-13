@@ -72,7 +72,7 @@ def build_mod(
             raise ValueError(f"Validation failed for {mod_tsv}: {details}")
 
     _validate_json_file(mod_dir / "manifest.json")
-    _validate_json_file(mod_dir / "language_info.json")
+    _validate_json_file(mod_dir / "add-language-info.json")
 
     if out.exists():
         shutil.rmtree(out)
