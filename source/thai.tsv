@@ -72,7 +72,7 @@ card_iron_bar_description		A shiny, valuable material	วัสดุเงา�
 card_iron_bar_name		Iron Bar	แท่งเหล็ก
 card_iron_deposit_description		Contains Iron Ore	มีแร่เหล็กอยู่ข้างใน
 card_iron_deposit_name		Iron Deposit	สายแร่เหล็ก
-card_iron_deposit_status		Punching Deposit	กำลังต่อยสายแร่เหล็ก
+card_iron_deposit_status		Punching Deposit	กำลังขุดสายแร่เหล็ก
 card_iron_ore_description		Can be turned into Iron Bars	นำไปหลอมเป็นแท่งเหล็กได้
 card_iron_ore_name		Iron Ore	แร่เหล็ก
 card_key_description		I wonder what it's for..	สงสัยจังว่าเอาไว้ไขอะไร...
@@ -117,7 +117,7 @@ card_potato_name		Potato	มันฝรั่ง
 card_quarry_description		An unlimited resource of Stone	แหล่งผลิตหินไม่จำกัด
 card_quarry_name		Quarry	เหมืองหิน
 card_quarry_status		Mining in Quarry	กำลังขุดหินในเหมือง
-card_rabbit_description		Fluffy poop machine	เครื่องผลิตมูลสัตว์ขนปุย
+card_rabbit_description		Fluffy poop machine	เจ้าขนปุย ขี้ไม่หยุด
 card_rabbit_name		Rabbit	กระต่าย
 card_rat_description		Small version of a Giant Rat	หนูยักษ์เวอร์ชันย่อส่วน
 card_rat_name		Rat	หนู
@@ -200,8 +200,8 @@ idea_lumbercamp_status_0		Building a Lumber Camp	กำลังสร้าง�
 idea_market_status_0		Building a Market	กำลังสร้างตลาด
 idea_milkshake_status_0		Making a Milkshake	กำลังทำมิลค์เชค
 idea_mine_status_0		Building a Mine	กำลังสร้างเหมืองแร่
-idea_offspring_name		Offspring	ทายาท
-idea_offspring_status_0		Creating Offspring	กำลังมีทายาท
+idea_offspring_name		Offspring	มีลูก
+idea_offspring_status_0		Creating Offspring	กำลังมีลูก
 idea_offspring_status_1		Creating Puppy	กำลังมีลูกสุนัข
 idea_omelette_status_0		Cooking an Omelette	กำลังทำออมเล็ต
 idea_planks_status_0		Creating Plank	กำลังทำไม้กระดาน
@@ -230,7 +230,7 @@ label_cant_be_sold		Can't be sold	ขายไม่ได้
 label_card_not_found		Card not yet found	ยังไม่พบการ์ดนี้
 label_cardopedia	The in-game encyclopedia for cards	Cardopedia	สารานุกรมการ์ด
 label_cards_found		[found]/[total] Cards Found	พบการ์ด [found]/[total] ใบ
-label_cards_infobox		Your current maximum amount of Cards is [max_card_count]. You have [card_count] [cardicon] (does not include Coins)	ขีดจำกัดการ์ดสูงสุดปัจจุบันของคุณคือ [max_card_count] ใบ คุณมี [card_count] [cardicon] (ไม่นับเหรียญ)
+label_cards_infobox		Your current maximum amount of Cards is [max_card_count]. You have [card_count] [cardicon] (does not include Coins)	เก็บการ์ดได้สูงสุด [max_card_count] ใบ ตอนนี้มี [card_count] [cardicon] (ไม่นับเหรียญ)
 label_cards_infobox_warning		You have too many [cardicon]. Get rid of Cards or you'll have to sell Cards at the end of the Moon!	[cardicon] เกินขีดจำกัดแล้ว! ลดจำนวนการ์ดลง ไม่งั้นต้องขายทิ้งตอนสิ้นวัน!
 label_clear_save		Clear Save	ล้างข้อมูลเซฟ
 label_clear_save_confirm		Are you sure you want to clear your save?	คุณแน่ใจหรือไม่ว่าต้องการล้างข้อมูลเซฟ?
@@ -271,7 +271,7 @@ label_moon_length_tooltip		The length of a Moon - longer is easier	ความ�
 label_new		New!	ใหม่!
 label_new_cards_found		<one>1 New Card Found<other>[count] New Cards Found	<one>พบการ์ดใหม่ 1 ใบ<other>พบการ์ดใหม่ [count] ใบ
 label_new_pack_unlocked		New Pack Unlocked!	ปลดล็อกซองการ์ดใหม่แล้ว!
-label_new_run_confirm		Are you sure you want to start a new run? You'll lose the progress in your current run!	คุณแน่ใจหรือไม่ว่าต้องการเริ่มเกมใหม่? ความคืบหน้าของรอบปัจจุบันจะหายไป!
+label_new_run_confirm		Are you sure you want to start a new run? You'll lose the progress in your current run!	เริ่มเกมใหม่ไหม? ถ้าเริ่มใหม่ ความคืบหน้าของเกมที่เล่นอยู่จะหายไป
 label_nice		Nice!	เยี่ยม!
 label_no		No	ไม่
 label_off		Off	ปิด
@@ -360,7 +360,7 @@ quest_kill_a_skeleton_text		Kill a Skeleton	สังหารโครงกร
 quest_kill_demon_text		Kill the Demon	สังหารปีศาจ
 quest_open_starter_pack_text		Open the Booster Pack	เปิดซองการ์ด
 quest_open_treasure_chest_text		Open a Treasure Chest	เปิดหีบสมบัติ
-quest_pick_berrybush_text		Drag the Villager on top of the Berry Bush	ลากชาวบ้านไปวางบนพุ่มเบอร์รี
+quest_pick_berrybush_text		Drag the Villager on top of the Berry Bush	ลากการ์ดชาวบ้านไปซ้อนบนการ์ดพุ่มเบอร์รี
 quest_reach_month_text		Reach Moon [count]	เล่นให้ถึงวันที่ [count]
 quest_second_villager_text		Get a Second Villager	มีชาวบ้านคนที่ 2
 quest_sell_at_market_text		Sell a Card at a Market	ขายการ์ดที่ตลาด
@@ -377,7 +377,7 @@ card_aquarium_description		Can hold 5 Fish	ใส่ปลาได้ 5 ตั�
 card_aquarium_name		Aquarium	ตู้ปลา
 card_banana_description		Everyone's favorite yellow fruit	ผลไม้สีเหลืองขวัญใจทุกคน
 card_banana_name		Banana	กล้วย
-card_banana_tree_description		Made of Bananas	ประกอบขึ้นจากกล้วย
+card_banana_tree_description		Made of Bananas	ทำจากกล้วย
 card_banana_tree_name		Banana Tree	ต้นกล้วย
 card_banana_tree_status		Punching Banana Tree	กำลังต่อยต้นกล้วย
 card_boat_status		Sailing Off	กำลังออกเรือ
@@ -2258,7 +2258,7 @@ card_uranium_deposit_status_0		Collecting Uranium	กำลังเก็บย
 quest_cities_academy_text		Build an Academy	สร้างสถาบันการศึกษา
 label_goblin_take_land_title		Goblins	ก็อบลิน
 label_goblin_take_land_text		There are Goblins on your board!	มีก็อบลินอยู่บนกระดานของคุณ!
-label_goblin_take_land_text_1		For each Goblin outside of conflict you will lose wellbeing	ก็อบลินแต่ละตัวที่อยู่นอกการปะทะจะทำให้คุณเสียความเป็นอยู่
+label_goblin_take_land_text_1		For each Goblin outside of conflict you will lose wellbeing	ก็อบลินแต่ละตัวที่ไม่ได้อยู่ในการต่อสู้จะทำให้เมืองเสียแต้มความเป็นอยู่
 label_goblin_conflict_title		Goblin Conflict	การปะทะกับก็อบลิน
 label_goblin_conflict_text		A group of Goblins entered your city to attack it	ก็อบลินกลุ่มหนึ่งบุกเข้ามาโจมตีเมืองของคุณ
 card_radar_station_name		Radar Station	สถานีเรดาร์
@@ -2272,7 +2272,7 @@ label_youtube_cities_dlc_text		This is a special early access build of the Stack
 card_financial_crisis_name		Financial Crisis	วิกฤตการเงิน
 card_financial_crisis_description		Credit default swaps gone wrong	สัญญาประกันความเสี่ยงผิดนัดชำระหนี้ที่พังไม่เป็นท่า
 label_financial_crisis_start		A Financial Crisis is about to hit the economy!	วิกฤตการเงินกำลังจะถล่มเศรษฐกิจ!
-label_financial_crisis_text		You are in the middle of a Financial Crisis - all pack prices are at 150%!	คุณกำลังอยู่ในช่วงวิกฤตการเงิน - ซองการ์ดทั้งหมดราคาเพิ่มขึ้นเป็น 150%!
+label_financial_crisis_text		You are in the middle of a Financial Crisis - all pack prices are at 150%!	ตอนนี้เกิดวิกฤตการเงิน ซองการ์ดทุกซองแพงขึ้น 50%!
 card_earthquake_name		Earthquake	แผ่นดินไหว
 card_earthquake_description		Richter scale 6.3	ขนาด 6.3 ริกเตอร์
 label_earthquake_start		An Earthquake is happening!	กำลังเกิดแผ่นดินไหว!
@@ -2633,10 +2633,10 @@ label_start_dino		Start the experiment	เริ่มการทดลอง
 label_cancel_dino		Cancel the experiment	ยกเลิกการทดลอง
 card_filtered_junction_name		Filter Junction	ทางแยกแบบกรอง
 card_filtered_junction_name_long		[card] Junction	ทางแยก[card]
-card_filtered_junction_description		Drag a Card on top to set the filter. It will output filtered card to the top road connection, and others to the bottom	ลากการ์ดมาวางด้านบนเพื่อตั้งค่าตัวกรอง การ์ดที่กรองจะถูกส่งไปยังถนนด้านบน ส่วนใบอื่นจะไปด้านล่าง
+card_filtered_junction_description		Drag a Card on top to set the filter. It will output filtered card to the top road connection, and others to the bottom	ลากการ์ดมาวางซ้อนบนทางแยกเพื่อตั้งตัวกรอง การ์ดชนิดเดียวกันจะไปทางถนนด้านบน ส่วนการ์ดอื่นจะไปทางถนนด้านล่าง
 card_filtered_junction_status_0		Constructing a Filtered Junction	กำลังสร้างทางแยกแบบกรอง
 card_filtered_crossroad_name		Filter Crossroads	สี่แยกแบบกรอง
 card_filtered_crossroad_name_long		[card] Crossroads	สี่แยก[card]
-card_filtered_crossroad_description		Drag a Card on top to set the Filter. It will output filtered card to the top road connection, and others to the bottom	ลากการ์ดมาวางด้านบนเพื่อตั้งค่าตัวกรอง การ์ดที่กรองจะถูกส่งไปยังถนนด้านบน ส่วนใบอื่นจะไปด้านล่าง
+card_filtered_crossroad_description		Drag a Card on top to set the Filter. It will output filtered card to the top road connection, and others to the bottom	ลากการ์ดมาวางซ้อนบนสี่แยกเพื่อตั้งตัวกรอง การ์ดชนิดเดียวกันจะไปทางถนนด้านบน ส่วนการ์ดอื่นจะไปทางถนนด้านล่าง
 card_filtered_crossroad_status_0		Constructing a Filtered Crossroads	กำลังสร้างสี่แยกแบบกรอง
 card_crab_scale_armor_description	"We had a report the Chinese translation isn't quite right for this (it uses ""scale"" as in ""weight scale""), could you have a look at it?"	The scales are impenetrable	กระดองแข็งแกร่งจนเจาะไม่เข้า
