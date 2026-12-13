@@ -1,5 +1,5 @@
 Term	Notes	English	Thai
-card_animal_pen_description		Can hold 5 Animals	ใส่สัตว์ได้ 5 ตัว
+card_animal_pen_description		Can hold 5 Animals	เลี้ยงสัตว์ได้ 5 ตัว
 card_animal_pen_name		Animal Pen	คอกสัตว์
 card_apple_description		Keeps doctors away	กินวันละลูกห่างไกลหมอ
 card_apple_name		Apple	แอปเปิล
@@ -13,13 +13,13 @@ card_berry_name		Berry	เบอร์รี
 card_berrybush_description		A bush with delicious berries in it	พุ่มไม้ที่มีเบอร์รีแสนอร่อย
 card_berrybush_name		Berry Bush	พุ่มเบอร์รี
 card_berrybush_status		Picking Berry Bush	กำลังเก็บเบอร์รีจากพุ่ม
-card_bone_description		Fact: a skeleton consists of many of these	เกร็ดความรู้: โครงกระดูกประกอบด้วยสิ่งนี้มากมาย
+card_bone_description		Fact: a skeleton consists of many of these	รู้ไหม? โครงกระดูกมีกระดูกแบบนี้ตั้งหลายชิ้น
 card_bone_name		Bone	กระดูก
 card_brick_description		A strong building material	วัสดุก่อสร้างที่แข็งแรง
 card_brick_name		Brick	อิฐ
 card_brickyard_description		Quickly turns Stone into Bricks	เปลี่ยนหินเป็นอิฐได้อย่างรวดเร็ว
 card_brickyard_name		Brickyard	โรงทำอิฐ
-card_campfire_description		Can be used to cook foods - it looks warm & cozy	ใช้ทำอาหารได้ - ดูอบอุ่นสบายดีนะ
+card_campfire_description		Can be used to cook foods - it looks warm & cozy	ใช้ทำอาหารได้ แถมยังดูอบอุ่นสบายดีนะ
 card_campfire_name		Campfire	กองไฟ
 card_carrot_description		The crunchiest vegetable	ผักที่กรอบที่สุด
 card_carrot_name		Carrot	แครอท
@@ -38,11 +38,11 @@ card_demon_description		The Final Boss	บอสใหญ่ตัวสุด�
 card_demon_name		Demon	ปีศาจ
 card_dog_description		Humanity's true best friend. Can do anything a Human can, just slower!	เพื่อนแท้ของมนุษย์ ทำได้ทุกอย่างที่คนทำได้ แค่ช้ากว่าหน่อย!
 card_dog_name		Dog	สุนัข
-card_egg_description		Can't be eaten raw: thanks salmonella	กินดิบไม่ได้: ต้องขอบคุณเชื้อซาลโมเนลลา
+card_egg_description		Can't be eaten raw: thanks salmonella	กินดิบไม่ได้ ขอบคุณนะ เชื้อซาลโมเนลลา
 card_egg_name		Egg	ไข่
 card_explorer_description		Very fast at exploring Locations, but slightly slower at other tasks	สำรวจสถานที่ได้เร็วมาก แต่ทำงานอื่นช้าลงเล็กน้อย
 card_explorer_name		Explorer	นักสำรวจ
-card_farm_description		An advanced building for growing Food	สิ่งก่อสร้างขั้นสูงสำหรับปลูกอาหาร
+card_farm_description		An advanced building for growing Food	สิ่งก่อสร้างขั้นสูงสำหรับเพาะปลูก
 card_farm_name		Farm	ฟาร์ม
 card_flint_description		Used to start fires	ใช้สำหรับจุดไฟ
 card_flint_name		Flint	หินเหล็กไฟ
@@ -53,7 +53,7 @@ card_frittata_description		Delicious! Eat it with a fork	อร่อยมา�
 card_frittata_name		Frittata	ฟริตตาต้า
 card_fruit_salad_description		A classic ancient food	อาหารโบราณสุดคลาสสิก
 card_fruit_salad_name		Fruit Salad	สลัดผลไม้
-card_garden_description		A simple building for growing Food	สิ่งก่อสร้างพื้นฐานสำหรับปลูกอาหาร
+card_garden_description		A simple building for growing Food	แปลงเพาะปลูกแบบง่าย ๆ
 card_garden_name		Garden	สวน
 card_giant_rat_description		Big version of a small Rat	หนูตัวเล็กเวอร์ชันขยายใหญ่
 card_giant_rat_name		Giant Rat	หนูยักษ์
@@ -63,7 +63,7 @@ card_goblin_description		A monster with bad posture	มอนสเตอร์�
 card_goblin_name		Goblin	ก็อบลิน
 card_gold_description		Humanity's best friend	เพื่อนรักของมนุษย์
 card_gold_name		Coin	เหรียญ
-card_graveyard_description		Very different from a normal yard	ต่างจากสนามหญ้าปกติอย่างสิ้นเชิง
+card_graveyard_description		Very different from a normal yard	ไม่เหมือนสวนหลังบ้านเลยสักนิด
 card_graveyard_name		Graveyard	สุสาน
 card_graveyard_status		Exploring Graveyard	กำลังสำรวจสุสาน
 card_house_description		A nice place to live	ที่อยู่อาศัยแสนสบาย
@@ -72,12 +72,12 @@ card_iron_bar_description		A shiny, valuable material	วัสดุเงา�
 card_iron_bar_name		Iron Bar	แท่งเหล็ก
 card_iron_deposit_description		Contains Iron Ore	มีแร่เหล็กอยู่ข้างใน
 card_iron_deposit_name		Iron Deposit	สายแร่เหล็ก
-card_iron_deposit_status		Punching Deposit	กำลังต่อยสายแร่
+card_iron_deposit_status		Punching Deposit	กำลังต่อยสายแร่เหล็ก
 card_iron_ore_description		Can be turned into Iron Bars	นำไปหลอมเป็นแท่งเหล็กได้
 card_iron_ore_name		Iron Ore	แร่เหล็ก
 card_key_description		I wonder what it's for..	สงสัยจังว่าเอาไว้ไขอะไร...
 card_key_name		Key	กุญแจ
-card_kid_description		A young'un. Needs a House to grow up in.	เจ้าตัวน้อย ต้องการบ้านเพื่อเติบโต
+card_kid_description		A young'un. Needs a House to grow up in.	เจ้าตัวน้อย ต้องมีบ้านถึงจะโตได้
 card_kid_name		Baby	เด็กทารก
 card_lumbercamp_description		An unlimited resource of Wood	แหล่งผลิตไม้ไม่จำกัด
 card_lumbercamp_name		Lumber Camp	ค่ายตัดไม้
@@ -86,7 +86,7 @@ card_map_description		Use a Map to turn a Villager into an Explorer	ใช้แ
 card_map_name		Map	แผนที่
 card_market_name		Market	ตลาด
 card_militia_name		Militia	ทหารอาสา
-card_milk_description		Fresh from the Cow	สดใหม่จากแม่วัว
+card_milk_description		Fresh from the Cow	รีดสด ๆ จากวัว
 card_milk_name		Milk	นม
 card_milkshake_description		It's Berry flavoured	รสเบอร์รี
 card_milkshake_name		Milkshake	มิลค์เชค
@@ -123,7 +123,7 @@ card_rat_description		Small version of a Giant Rat	หนูยักษ์เ�
 card_rat_name		Rat	หนู
 card_raw_meat_description		Should be cooked first	ควรปรุงสุกก่อนกิน
 card_raw_meat_name		Raw Meat	เนื้อดิบ
-card_rock_description		It looks sturdy, yet punchable	ดูแข็งแกร่ง แต่ก็ต่อยแตกได้นะ
+card_rock_description		It looks sturdy, yet punchable	ดูแข็งดี แต่ก็น่าจะต่อยไหวนะ
 card_rock_name		Rock	ก้อนหิน
 card_rock_status		Punching Rock	กำลังต่อยก้อนหิน
 card_sawmill_description		Quickly turns Wood into Planks	เปลี่ยนไม้เป็นไม้กระดานได้อย่างรวดเร็ว
@@ -134,9 +134,9 @@ card_skeleton_description		A monster consisting of a set of bones	มอนส�
 card_skeleton_name		Skeleton	โครงกระดูก
 card_slime_description		3 small slimes in a trench coat	สไลม์ตัวเล็ก 3 ตัวแอบอยู่ในเสื้อโค้ต
 card_slime_name		Slime	สไลม์
-card_small_slime_description		A goodie-filled goo	เมือกนิ่มที่มีของซ่อนอยู่ข้างใน
+card_small_slime_description		A goodie-filled goo	เมือกยืด ๆ ที่ซ่อนของดีไว้ข้างใน
 card_small_slime_name		Small Slime	สไลม์ตัวเล็ก
-card_soil_description		A simple and slow way of growing Food	วิธีปลูกอาหารแบบง่ายๆ แต่ช้าหน่อย
+card_soil_description		A simple and slow way of growing Food	ใช้เพาะปลูกได้ง่าย ๆ แต่โตช้าหน่อย
 card_soil_name		Soil	ดิน
 card_spear_description		Stick with a pointy end	กิ่งไม้ที่มีปลายแหลม
 card_spear_name		Spear	หอก
@@ -151,11 +151,11 @@ card_stove_name		Stove	เตาไฟ
 card_sword_description		An Iron Bar with a pointy end	แท่งเหล็กที่มีปลายแหลม
 card_sword_name		Sword	ดาบ
 card_swordsman_name		Swordsman	นักดาบ
-card_temple_description		An important place of worship. It needs a mysterious artifact.	สถานที่สักการะอันสำคัญ ต้องการวัตถุโบราณลึกลับ
+card_temple_description		An important place of worship. It needs a mysterious artifact.	สถานที่สักการะสำคัญ ต้องใช้วัตถุโบราณลึกลับ
 card_temple_name		Temple	วิหาร
 card_travelling_cart_description		Give me 5 Coins and I'll give you a Card!	จ่ายมา 5 เหรียญ แล้วฉันจะให้การ์ด 1 ใบ!
 card_travelling_cart_name		Travelling Cart	เกวียนพ่อค้า
-card_treasure_chest_description		It's locked	มันล็อกอยู่
+card_treasure_chest_description		It's locked	ถูกล็อกอยู่
 card_treasure_chest_name		Treasure Chest	หีบสมบัติ
 card_tree_description		Made of Wood and Sticks	ประกอบขึ้นจากไม้และกิ่งไม้
 card_tree_name		Tree	ต้นไม้
@@ -223,8 +223,8 @@ ideagroup_cooking		Cooking	ทำอาหาร
 ideagroup_military		Military	การทหาร
 ideagroup_resources		Resources	ทรัพยากร
 label_an_idea		An Idea	ไอเดีย
-label_back		Back	ย้อนกลับ
-label_back_to_menu		Back to menu	กลับสู่เมนู
+label_back		Back	กลับ
+label_back_to_menu		Back to menu	กลับเมนู
 label_buy_packs_to_find_idea		Buy Packs to find this Idea	ซื้อซองการ์ดเพื่อค้นหาไอเดียนี้
 label_cant_be_sold		Can't be sold	ขายไม่ได้
 label_card_not_found		Card not yet found	ยังไม่พบการ์ดนี้
@@ -237,8 +237,8 @@ label_clear_save_confirm		Are you sure you want to clear your save?	คุณแ
 label_coin_infobox_text		The total amount of Coins you have	จำนวนเหรียญทั้งหมดที่คุณมี
 label_coin_infobox_title		Coins	เหรียญ
 label_combat_speed		Attack Speed:	ความเร็วโจมตี:
-label_complete_more_quests		<one>Complete 1 more quest to unlock a new Pack!<other>Complete [remaining] more quests to unlock a new Pack!	<one>ทำภารกิจอีก 1 อย่างเพื่อปลดล็อกซองการ์ดใหม่!<other>ทำภารกิจอีก [remaining] อย่างเพื่อปลดล็อกซองการ์ดใหม่!
-label_complete_more_quests_for_pack		<one>Complete 1 more quest to unlock this Pack!<other>Complete [remaining] more quests to unlock this Pack!	<one>ทำภารกิจอีก 1 อย่างเพื่อปลดล็อกซองการ์ดนี้!<other>ทำภารกิจอีก [remaining] อย่างเพื่อปลดล็อกซองการ์ดนี้!
+label_complete_more_quests		<one>Complete 1 more quest to unlock a new Pack!<other>Complete [remaining] more quests to unlock a new Pack!	<one>ทำอีก 1 ภารกิจเพื่อปลดล็อกซองการ์ดใหม่!<other>ทำอีก [remaining] ภารกิจเพื่อปลดล็อกซองการ์ดใหม่!
+label_complete_more_quests_for_pack		<one>Complete 1 more quest to unlock this Pack!<other>Complete [remaining] more quests to unlock this Pack!	<one>ทำอีก 1 ภารกิจเพื่อปลดล็อกซองนี้!<other>ทำอีก [remaining] ภารกิจเพื่อปลดล็อกซองนี้!
 label_completed_main_quest		You completed the Main Quest!	คุณทำภารกิจหลักสำเร็จแล้ว!
 label_continue		Continue	เล่นต่อ
 label_continue_run		Continue Run (Moon [moon])	เล่นต่อ (วันที่ [moon])
@@ -382,7 +382,7 @@ card_banana_tree_name		Banana Tree	ต้นกล้วย
 card_banana_tree_status		Punching Banana Tree	กำลังต่อยต้นกล้วย
 card_boat_status		Sailing Off	กำลังออกเรือ
 card_bottle_of_rum_description		Be careful: gets Villagers drunk!	ระวัง: ทำให้ชาวบ้านเมาได้!
-card_bottle_of_rum_name		Bottle of Rum	ขวดเหล้ารัม
+card_bottle_of_rum_name		Bottle of Rum	เหล้ารัม
 card_bottle_of_water_description		A transparent bottle filled with transparent liquid	ขวดใสที่บรรจุของเหลวใส
 card_bottle_of_water_name		Bottle of Water	ขวดน้ำ
 card_captain_description		An expert in naval travel, sails off faster	ผู้เชี่ยวชาญการเดินเรือ ออกเรือได้เร็วขึ้น
@@ -412,7 +412,7 @@ card_composter_description		Turns 5 Food into Soil	เปลี่ยนอา�
 card_composter_name		Composter	ถังหมักปุ๋ย
 card_cooked_crab_meat_description		It's fancy	ดูหรูหราน่ากิน
 card_cooked_crab_meat_name		Cooked Crab	ปูปรุงสุก
-card_cooked_fish_description		I can taste the grill marks	ได้รสชาติรอยย่างเลย
+card_cooked_fish_description		I can taste the grill marks	รอยย่างนี่แหละที่เพิ่มรสชาติ
 card_cooked_fish_name		Grilled Fish	ปลาย่าง
 card_cotton_description		Nature's wool	ขนแกะจากธรรมชาติ
 card_cotton_name		Cotton	ฝ้าย
@@ -520,7 +520,7 @@ card_seagull_description		An angry bird	นกขี้โมโห
 card_seagull_name		Seagull	นกนางนวล
 card_seaweed_description		Salad of the sea	สลัดแห่งท้องทะเล
 card_seaweed_name		Seaweed	สาหร่ายทะเล
-card_shark_description		A type of big angry fish	ปลาตัวใหญ่สุดดุร้าย
+card_shark_description		A type of big angry fish	ปลาตัวใหญ่ขี้โมโห
 card_shark_name		Shark	ฉลาม
 card_sheep_description		Fluffy!	นุ่มฟู!
 card_sheep_name		Sheep	แกะ
@@ -564,8 +564,8 @@ idea_befriending_pirate_status		Befriending Pirate	กำลังผูกม�
 idea_bottle_status_0		Making Bottle	กำลังทำขวด
 idea_cathedral_status_0		Building Cathedral	กำลังสร้างมหาวิหาร
 idea_ceviche_status		Making Ceviche	กำลังทำเซบิเช่
-idea_charcoal_status		Making Charcoal	กำลังเผาถ่าน
-idea_charcoal_status_0		Making Charcoal	กำลังเผาถ่าน
+idea_charcoal_status		Making Charcoal	กำลังเผาถ่านไม้
+idea_charcoal_status_0		Making Charcoal	กำลังเผาถ่านไม้
 idea_compass_status		Making Compass	กำลังทำเข็มทิศ
 idea_composter_status		Building Composter	กำลังสร้างถังหมักปุ๋ย
 idea_composting_status		Composting	กำลังหมักปุ๋ย
@@ -791,7 +791,7 @@ attackspeed_extremelyfast		Extremely Fast	เร็วสุดขีด
 card_amulet_of_forest_description		You feel the healing power of nature running through you	คุณสัมผัสได้ถึงพลังฟื้นฟูแห่งธรรมชาติที่ไหลเวียนในตัว
 card_amulet_of_forest_name		Forest Amulet	เครื่องรางแห่งป่า
 card_amulet_of_mountain_description		It grounds you	ทำให้คุณมั่นคงดุจขุนเขา
-card_amulet_of_mountain_name		Mountain Amulet	เครื่องรางแห่งขุนเขา
+card_amulet_of_mountain_name		Mountain Amulet	เครื่องรางภูเขา
 card_archer_description		Afraid to get too close	กลัวที่จะเข้าใกล้เกินไป
 card_archer_name		Archer	พลธนู
 card_axe_description		For chopping wood and monsters	ใช้ตัดไม้และฟันมอนสเตอร์
@@ -924,7 +924,7 @@ card_spiked_plank_name		Spiked Plank	ไม้กระดานติดหน�
 card_stable_portal_name		Stable Portal	ประตูมิติเสถียร
 card_stable_portal_status		Entering the Portal	กำลังเข้าสู่ประตูมิติ
 card_staff_of_fear_description		Very scary!!	น่ากลัวสุดๆ!!
-card_staff_of_fear_name		Staff of Fear	คทาแห่งความหวาดกลัว
+card_staff_of_fear_name		Staff of Fear	คทาข่มขวัญ
 card_strange_portal_description		It looks threatening. I wonder if we can enter it?	ดูน่ากลัวชะมัด ไม่รู้ว่าเราจะเข้าไปได้ไหมนะ?
 card_strange_portal_name		Strange Portal	ประตูมิติประหลาด
 card_throwing_star_description		Fast and accurate, ninjas love them	เร็วและแม่นยำ นินจาชอบมาก
@@ -960,7 +960,7 @@ hitchance_high		High	สูง
 hitchance_veryhigh		Very High	สูงมาก
 hitchance_extremelyhigh		Extremely High	สูงสุดขีด
 idea_amulet_of_forest_status_0		Crafting Amulet of the Forest	กำลังสร้างเครื่องรางแห่งป่า
-idea_amulet_of_mountain_status_0		Crafting Amulet of the Mountain	กำลังสร้างเครื่องรางแห่งขุนเขา
+idea_amulet_of_mountain_status_0		Crafting Amulet of the Mountain	กำลังสร้างเครื่องรางภูเขา
 idea_axe_status_0		Creating an Axe	กำลังสร้างขวาน
 idea_blowpipe_status_0		Creating a Blowpipe	กำลังสร้างกล้องเป่าลูกดอก
 idea_blunderbuss_status_0		Creating a Blunderbuss	กำลังสร้างปืนปากแตร
@@ -1082,7 +1082,7 @@ quest_wear_bunny_hat_text		Make a Villager wear a Rabbit Hat	ให้ชาว�
 quest_wear_crab_scale_armor_text		Make a Villager wear Crab Scale Armor	ให้ชาวบ้านสวมเกราะกระดองปู
 questgroup_equipment		Strengthen Up	เสริมความแกร่ง
 questgroup_forest_mainquest		The Dark Forest	ป่ามืด
-rumor_combat_description		Some attack types are stronger against others. For example, Melee beats Magic!	การโจมตีบางประเภทจะชนะทางประเภทอื่น เช่น ระยะประชิดชนะเวทมนตร์!
+rumor_combat_description		Some attack types are stronger against others. For example, Melee beats Magic!	การโจมตีแต่ละประเภทมีทางได้เปรียบกัน เช่น การโจมตีระยะประชิดได้เปรียบเวทมนตร์!
 rumor_combat_name		Combat	การต่อสู้
 specialhit_bleeding_long		[chance]% chance to Bleed [target]	โอกาส [chance]% ทำให้ [target] เลือดไหล
 specialhit_crit_long		[chance]% chance to do a Critical Hit on [target]	โอกาส [chance]% โจมตีคริติคอลใส่ [target]
@@ -1135,7 +1135,7 @@ card_rare_portal_name		Rare Portal	ประตูมิติหายาก
 card_rare_portal_description		It looks threatening. I wonder if we can enter it?	ดูน่ากลัวชะมัด ไม่รู้ว่าเราจะเข้าไปได้ไหมนะ?
 label_forest_wave_endless_end2		You have finished the Dark Forest quest	คุณทำภารกิจป่ามืดสำเร็จแล้ว
 label_max_villager_in_portal		You can only take 7 Villagers in the portal	คุณสามารถพาชาวบ้านเข้าประตูมิติได้สูงสุด 7 คนเท่านั้น
-card_stable_portal_description		A permanent portal to The Dark Forest. Can move 7 Cards. Time for revenge!	ประตูมิติถาวรสู่ป่ามืด ส่งการ์ดไปได้ 7 ใบ ได้เวลาล้างแค้นแล้ว!
+card_stable_portal_description		A permanent portal to The Dark Forest. Can move 7 Cards. Time for revenge!	ประตูมิติถาวรสู่ป่ามืด ย้ายการ์ดได้สูงสุด 7 ใบ ได้เวลาล้างแค้นแล้ว!
 label_update_title_forest		The Dark Forest Update	อัปเดตป่ามืด
 label_update_text_forest	The # adds newlines to the text. Please keep them	The latest update is here! We've added a new area, made big changes to the combat in the game, and added several quality of life fixes!##This update brings a lot of changes to the base game. For the best experience you should start a new run!	อัปเดตล่าสุดมาแล้ว! เราได้เพิ่มพื้นที่ใหม่ ปรับปรุงระบบการต่อสู้ครั้งใหญ่ และเพิ่มการปรับแต่งเพื่อความสะดวกสบายอีกมากมาย!##อัปเดตนี้เปลี่ยนแปลงตัวเกมหลักค่อนข้างมาก เพื่อประสบการณ์ที่ดีที่สุด แนะนำให้เริ่มเกมใหม่!
 card_militia_description		A villager that's ready to rumble.	ชาวบ้านที่พร้อมลุยเต็มที่
@@ -1185,7 +1185,7 @@ card_slaughter_house_name		Butchery	โรงชำแหละ
 card_slaughter_house_description		Sends animals on vacation	ส่งสัตว์ไปพักร้อน
 idea_slaughterhouse_status_0		Building a Butchery	กำลังสร้างโรงชำแหละ
 card_wishing_well_name		Wishing Well	บ่อน้ำอธิษฐาน
-card_wishing_well_description_long		<one>It gives you a wish for every [count] coins. You currently have [amount] wish<other>It gives you a wish for every [count] coins. You currently have [amount] wishes	<one>มอบคำอธิษฐานให้ 1 ครั้งทุกๆ [count] เหรียญ ตอนนี้คุณมี [amount] คำอธิษฐาน<other>มอบคำอธิษฐานให้ 1 ครั้งทุกๆ [count] เหรียญ ตอนนี้คุณมี [amount] คำอธิษฐาน
+card_wishing_well_description_long		<one>It gives you a wish for every [count] coins. You currently have [amount] wish<other>It gives you a wish for every [count] coins. You currently have [amount] wishes	<one>ได้รับคำอธิษฐาน 1 ข้อต่อ [count] เหรียญ ตอนนี้มีคำอธิษฐาน [amount] ข้อ<other>ได้รับคำอธิษฐาน 1 ข้อต่อ [count] เหรียญ ตอนนี้มีคำอธิษฐาน [amount] ข้อ
 card_wishing_well_wish_1		Aah! My first wish	อา! คำอธิษฐานแรกของฉัน
 card_wishing_well_wish_2		I'm feeling lucky!	รู้สึกดวงดีจัง!
 card_wishing_well_wish_5		Oh happy days!	ช่างเป็นวันที่แสนสุข!
@@ -1351,7 +1351,7 @@ card_euphoria_name		Euphoria	ความปีติยินดี
 card_euphoria_status_0		Creating Euphoria	กำลังสร้างความปีติยินดี
 card_fiend_description		A large, demon-like creature	สิ่งมีชีวิตขนาดใหญ่คล้ายปีศาจ
 card_fiend_name		Fiend	อสูรร้าย
-card_fish_chips_description		Not to be confused with Fish and Crisps	อย่าสับสนกับปลาทอดมันฝรั่งแผ่นล่ะ
+card_fish_chips_description		Not to be confused with Fish and Crisps	อย่าสับสนกับปลาทอดเสิร์ฟคู่มันฝรั่งแผ่นกรอบล่ะ
 card_fish_chips_name		Fish and Chips	ฟิชแอนด์ชิปส์
 card_fish_chips_status_0		Making Fish and Chips	กำลังทำฟิชแอนด์ชิปส์
 card_flour_description		Sandy. The main ingredient for Dough	เนื้อร่วนละเอียด วัตถุดิบหลักสำหรับทำแป้งโดว์
@@ -1359,8 +1359,8 @@ card_flour_mill_description		Turns Wheat into Flour	เปลี่ยนข้�
 card_flour_mill_name		Flour Mill	โรงสีแป้ง
 card_flour_name		Flour	แป้งสาลี
 card_fountain_of_youth_description		Lifts the Curse of Death	ลบล้างคำสาปแห่งความตาย
-card_fountain_of_youth_name		Fountain of Youth	น้ำพุแห่งความเยาว์วัย
-card_fountain_of_youth_status_0		Creating The Fountain of Youth	กำลังสร้างน้ำพุแห่งความเยาว์วัย
+card_fountain_of_youth_name		Fountain of Youth	น้ำพุเยาว์วัย
+card_fountain_of_youth_status_0		Creating The Fountain of Youth	กำลังสร้างน้ำพุเยาว์วัย
 card_french_fries_description		Crispy Potato	มันฝรั่งทอดกรอบ
 card_french_fries_name		French Fries	เฟรนช์ฟรายส์
 card_french_fries_status_0		Frying French Fries	กำลังทอดเฟรนช์ฟรายส์
@@ -1457,8 +1457,8 @@ card_pizza_description		Hell yeah	สุดยอดไปเลย
 card_pizza_name		Pizza	พิซซ่า
 card_pizza_status_0		Making Pizza	กำลังทำพิซซ่า
 card_plague_mask_description		You can't get Sick	ทำให้คุณไม่ป่วย
-card_plague_mask_name		Plague Mask	หน้ากากหมอโรคระบาด
-card_plague_mask_status_0		Making a Plague Mask	กำลังสร้างหน้ากากหมอโรคระบาด
+card_plague_mask_name		Plague Mask	หน้ากากกันโรค
+card_plague_mask_status_0		Making a Plague Mask	กำลังทำหน้ากากกันโรค
 card_poop_cant_sell		You can't sell Poop when the Curse of Death is active	ไม่สามารถขายมูลสัตว์ได้ขณะที่คำสาปแห่งความตายยังมีผลอยู่
 card_poop_slime_description		Slime made of Poop	สไลม์ที่เกิดจากมูลสัตว์
 card_poop_slime_name		Poop Slime	สไลม์มูลสัตว์
@@ -1481,7 +1481,7 @@ card_royal_banquet_name		Royal Banquet	งานเลี้ยงหลวง
 card_royal_banquet_status_0		Preparing a Royal Banquet	กำลังเตรียมงานเลี้ยงหลวง
 card_royal_crown_description		Gives you strength and makes you greedy	มอบพลังให้คุณ แต่ก็ทำให้คุณโลภมากขึ้น
 card_royal_crown_name		Royal Crown	มงกุฎหลวง
-card_royal_description	nog even over nadenken	A spoiled brat	เด็กถูกตามใจจนเสียนิสัย
+card_royal_description	nog even over nadenken	A spoiled brat	เอาแต่ใจเพราะถูกตามใจจนเสียนิสัย
 card_royal_description_demand_2		He demands that you bring him a Dragon Egg. Come back to him when you have it. 	เขาต้องการให้คุณนำไข่มังกรมาให้ กลับมาหาเขาเมื่อคุณหามาได้แล้ว
 card_royal_guard_description		Will give their life for the Royal	พร้อมสละชีพเพื่อราชนิกุล
 card_royal_guard_name		Royal Guard	ทหารองครักษ์
@@ -1544,7 +1544,7 @@ card_wine_status_0		Making Wine	กำลังหมักไวน์
 card_winter_coat_description		Wonderful in winter	อุ่นสบายสุดๆ ในฤดูหนาว
 card_winter_coat_name		Winter Coat	เสื้อโค้ตกันหนาว
 card_winter_coat_status_0		Making Winter Coat	กำลังตัดเย็บเสื้อโค้ตกันหนาว
-card_wishing_well_description		It grants you a wish for every [count] coins.	ให้พรคุณ 1 ข้อทุกๆ [count] เหรียญ
+card_wishing_well_description		It grants you a wish for every [count] coins.	ได้รับคำอธิษฐาน 1 ข้อต่อ [count] เหรียญ
 card_wool_dress_description		A dress to impress	ชุดกระโปรงสวยสะกดตา
 card_wool_dress_name		Fancy Dress	ชุดกระโปรงหรู
 card_wool_dress_status_0		Making a Fancy Dress	กำลังตัดเย็บชุดกระโปรงหรู
@@ -1567,7 +1567,7 @@ cutscene_greed_middle_text_0		This Greedy Royal thinks he can demand everything.
 cutscene_greed_middle_text_1		I'm sure his demands will soon be his downfall	ข้ามั่นใจว่าคำเรียกร้องของเขาจะเป็นจุดจบของตัวเองในไม่ช้า
 cutscene_happiness_end_text_0		I found a way to get rid of the curse	ข้าพบวิธีลบล้างคำสาปแล้ว
 cutscene_happiness_end_text_1		Combine 3 Euphoria with the Curse of Sadness	นำความปีติยินดี 3 ใบมารวมกับคำสาปแห่งความเศร้า
-cutscene_happiness_end_text_2		Here is the Idea for it	นี่คือไอเดียสำหรับทำสิ่งนั้น
+cutscene_happiness_end_text_2		Here is the Idea for it	นี่คือไอเดียสำหรับล้างคำสาป
 cutscene_happiness_middle_text_1		If we get more Happiness, we might be able to lift the Curse of Sadness	ถ้าเราได้ความสุขมากกว่านี้ เราอาจจะลบล้างคำสาปแห่งความเศร้าได้นะ
 demand_fancy_dress_start_text		I am going to give this dress to a very pretty person!	ข้าจะมอบชุดนี้ให้กับคนที่งดงามมากๆ คนหนึ่ง!
 demand_fancy_dress_success_text		The dress was a perfect gift, she loved it! I always have the greatest ideas!	ชุดนี้เป็นของขวัญที่สมบูรณ์แบบมาก นางชอบสุดๆ! ข้านี่มีไอเดียยอดเยี่ยมตลอดเลย!
@@ -1666,7 +1666,7 @@ label_final_demand_text_3		A dear friend of mine got a Phoenix Egg for his birth
 label_final_demand_text_4		There is a Merchant in town, and he's selling a Dragon Egg! Get it for me!	มีพ่อค้ามาที่เมือง และเขากำลังขายไข่มังกรอยู่! ไปเอามาให้ข้าเดี๋ยวนี้!
 label_forest_update		The Dark Forest	ป่ามืด
 label_fountain_text		The fountain prevented your Villagers from aging	น้ำพุช่วยหยุดไม่ให้ชาวบ้านของคุณแก่ชราลง
-label_fountain_title		Fountain of Youth	น้ำพุแห่งความเยาว์วัย
+label_fountain_title		Fountain of Youth	น้ำพุเยาว์วัย
 label_giving_happiness	nog over nadenken	Giving Happiness...	กำลังมอบความสุข...
 label_greed_demand_failed_fight		I'll have to teach you a lesson... Guards!!	ข้าคงต้องสั่งสอนเจ้าเสียหน่อยแล้ว... ทหาร!!
 label_greed_demand_failed_first_time		This is your first offence, so I will let it slide. Don't let it happen again!	นี่เป็นความผิดครั้งแรก ข้าจะยอมปล่อยผ่านไป อย่าให้เกิดขึ้นอีกล่ะ!
@@ -1776,7 +1776,7 @@ quest_death_befriend_cat_text		Befriend a Cat	ผูกมิตรกับแ�
 quest_death_breed_cow_text		Breed a Cow	ผสมพันธุ์วัว
 quest_death_build_lumbercamp_text		Build a Lumber Camp	สร้างค่ายตัดไม้
 quest_death_build_outhouse_text		Build an Outhouse	สร้างส้วมหลุม
-quest_death_create_fountain_of_youth_text		Build the Fountain of Youth	สร้างน้ำพุแห่งความเยาว์วัย
+quest_death_create_fountain_of_youth_text		Build the Fountain of Youth	สร้างน้ำพุเยาว์วัย
 quest_death_cure_sick_villager_text		Cure a Sick Villager	รักษาชาวบ้านที่ป่วย
 quest_death_explore_ruins_text		Explore the Ruins	สำรวจซากปรักหักพัง
 quest_death_find_cure_text		Figure out how to lift the curse	หาวิธีถอนคำสาป
@@ -2005,7 +2005,7 @@ card_science_status_0		Creating Science	กำลังสร้างวิท�
 card_uranium_name		Uranium	ยูเรเนียม
 card_uranium_description		Handle carefully...	โปรดจับอย่างระมัดระวัง...
 card_oil_name		Oil	น้ำมัน
-card_oil_description		Nasty dinosaur goop	เมือกไดโนเสาร์สุดเหนียวเหนอะ
+card_oil_description		Nasty dinosaur goop	เมือกไดโนเสาร์ชวนแหวะ
 card_oil_rig_name		Oil Rig	แท่นขุดเจาะน้ำมัน
 card_oil_rig_description		Uses energy to drill for Oil	ใช้พลังงานในการขุดเจาะน้ำมัน
 card_oil_rig_status_0		Building an Oil Rig	กำลังสร้างแท่นขุดเจาะน้ำมัน
@@ -2031,9 +2031,9 @@ card_city_hall_description_old		Increases Card Cap by 1 for every 10 Money	เ�
 card_city_hall_status_0		Constructing a City Hall	กำลังสร้างศาลาว่าการเมือง
 card_automatic_resources_name		Automatic Resources	ทรัพยากรอัตโนมัติ
 card_automatic_resources_description		Infinite automation	ระบบอัตโนมัติไร้ขีดจำกัด
-card_lumber_mill_name		Tree Plantation	สวนป่าปลูก
+card_lumber_mill_name		Tree Plantation	สวนป่า
 card_lumber_mill_description		An infinite source of Lumber	แหล่งไม้ซุงไร้ขีดจำกัด
-card_lumber_mill_status_0		Constructing a Tree Plantation	กำลังสร้างสวนป่าปลูก
+card_lumber_mill_status_0		Constructing a Tree Plantation	กำลังสร้างสวนป่า
 card_lumber_mill_status		Collecting Wood	กำลังเก็บไม้
 card_gravel_pit_name		Gravel Pit	บ่อกรวด
 card_gravel_pit_description		An infinite source of Gravel	แหล่งกรวดไร้ขีดจำกัด
@@ -2041,7 +2041,7 @@ card_gravel_pit_status_0		Constructing a Gravel Pit	กำลังสร้า�
 card_gravel_pit_status		Mining Gravel	กำลังขุดกรวด
 card_ore_mine_status		Mining Ore	กำลังขุดแร่
 card_automatic_resources_rumor_name		Extraction	การสกัดทรัพยากร
-card_automatic_resources_rumor_description		Combine a Deposit, Factory Parts and a Worker.##For example, doing this with a Lumber Deposit will make a Tree Plantation	รวมแหล่งทรัพยากร ชิ้นส่วนโรงงาน และคนงานเข้าด้วยกัน##ตัวอย่างเช่น การทำเช่นนี้กับแหล่งไม้ซุงจะสร้างสวนป่าปลูก
+card_automatic_resources_rumor_description		Combine a Deposit, Factory Parts and a Worker.##For example, doing this with a Lumber Deposit will make a Tree Plantation	รวมแหล่งทรัพยากร ชิ้นส่วนโรงงาน และคนงานเข้าด้วยกัน##ตัวอย่างเช่น การทำเช่นนี้กับแหล่งไม้ซุงจะสร้างสวนป่า
 cutscene_cities_first_moon_title		A moon has passed	หนึ่งวันผ่านไป
 cutscene_cities_first_moon_text_0		The first moon has passed and the city's wellbeing has been updated	วันแรกผ่านไปแล้ว และความเป็นอยู่ที่ดีของเมืองได้รับการอัปเดตแล้ว
 cutscene_cities_first_moon_text_1		Your goal is to increase the city's wellbeing. Don't let it get too low or you will lose the city...	เป้าหมายของคุณคือการเพิ่มความเป็นอยู่ที่ดีของเมือง อย่าปล่อยให้ต่ำเกินไป มิฉะนั้นคุณจะสูญเสียเมืองนี้...
@@ -2057,9 +2057,9 @@ label_requirement_take_food		Used [amount] Food:	ใช้อาหาร [amoun
 label_requirement_has_housing		Has housing:	มีที่อยู่อาศัย:
 card_metal_scraps_name		Metal Scraps	เศษโลหะ
 card_metal_scraps_description		Rusty bits of metal	เศษเหล็กขึ้นสนิม
-card_storage_container_name		Storage Container	ตู้คอนเทนเนอร์เก็บของ
+card_storage_container_name		Storage Container	ตู้เก็บของ
 card_storage_container_description		A place to store your resources. Contained cards don't count towards your Card Cap	ที่สำหรับเก็บทรัพยากร การ์ดที่เก็บไว้จะไม่ถูกนับรวมในขีดจำกัดการ์ด
-card_storage_container_status_0		Constructing a Storage Container	กำลังสร้างตู้คอนเทนเนอร์เก็บของ
+card_storage_container_status_0		Constructing a Storage Container	กำลังสร้างตู้เก็บของ
 card_treadmill_name		Hamster Wheel	กงล้อแฮมสเตอร์
 card_treadmill_description		Generates energy using labor	ผลิตพลังงานโดยใช้แรงงาน
 card_treadmill_status_0		Constructing a Hamster Wheel	กำลังสร้างกงล้อแฮมสเตอร์
@@ -2073,7 +2073,7 @@ statuseffect_max_on_board_description		You've already built this landmark	คุ
 statuseffect_max_on_board_lore		We don't need any more of those!	เราไม่ต้องการเพิ่มอีกแล้ว!
 statuseffect_max_on_board_name		Max reached	ถึงขีดจำกัดแล้ว
 pack_cities_ideas_2_text		Advanced Automation	ระบบอัตโนมัติขั้นสูง
-quest_cities_automatic_resources_text		Make a Tree Plantation	สร้างสวนป่าปลูก
+quest_cities_automatic_resources_text		Make a Tree Plantation	สร้างสวนป่า
 quest_cities_get_oil_text		Drill for Oil	ขุดเจาะน้ำมัน
 quest_cities_refine_oil_text		Make Plastic	ผลิตพลาสติก
 quest_cities_industrial_smelter_text		Make an Industrial Smelter	สร้างเตาหลอมอุตสาหกรรม
@@ -2096,7 +2096,7 @@ cutscene_cities_landfill_overflow_text_1		You will not be able to use it for a w
 card_overflowing_landfill_name		Overflowing Landfill	บ่อฝังกลบขยะล้น
 card_overflowing_landfill_description		It's kinda gross	ค่อนข้างน่าขยะแขยงเลยทีเดียว
 card_storage_container_name_override		[resource] Container	ตู้เก็บ [resource]
-card_storage_container_description_long		A Container containing [amount] [resource]	ตู้คอนเทนเนอร์ที่บรรจุ [resource] จำนวน [amount]
+card_storage_container_description_long		A Container containing [amount] [resource]	ตู้ที่บรรจุ [resource] จำนวน [amount]
 cutscene_cities_disaster_title		Uh oh!	แย่แล้ว!
 cutscene_cities_disaster_text_0		A disaster just happened	เพิ่งเกิดภัยพิบัติขึ้น
 cutscene_cities_disaster_text_1		Disasters will influence your game in different ways	ภัยพิบัติจะส่งผลต่อเกมของคุณในรูปแบบต่างๆ
@@ -2117,12 +2117,12 @@ card_genius_description		Rumored to have an IQ of 538	ลือกันว่�
 card_particle_collider_name		Particle Collider	เครื่องชนอนุภาค
 card_particle_collider_description		Collides particles at very high speed	ยิงอนุภาคชนกันด้วยความเร็วสูงมาก
 card_particle_collider_status_0		Constructing a Particle Collider	กำลังสร้างเครื่องชนอนุภาค
-card_particle_collider_status_1		Colliding Particles	กำลังยิงชนอนุภาค
+card_particle_collider_status_1		Colliding Particles	กำลังเร่งอนุภาคให้ชนกัน
 card_ufo_event_name		Crashed UFO	ยูเอฟโอตก
 card_ufo_event_description		The government tried hiding it	รัฐบาลพยายามปกปิดเรื่องนี้ไว้
-cutscene_cities_event_ufo_title		Crash	พุ่งชน
+cutscene_cities_event_ufo_title		Crash	ยานตก
 cutscene_cities_event_ufo_text_0		It's an unidentified crashed object...	มันคือวัตถุไม่ทราบชนิดที่ตกลงมา...
-cutscene_cities_event_ufo_text_1		Maybe you can figure out some of its technology...	บางทีคุณอาจไขความลับเทคโนโลยีของมันได้บ้าง...
+cutscene_cities_event_ufo_text_1		Maybe you can figure out some of its technology...	บางทีคุณอาจถอดรหัสเทคโนโลยีของมันได้บางส่วน...
 card_quantum_entangled_uranium_name		Quantum Matter	สสารควอนตัม
 card_quantum_entangled_uranium_description		A highly unstable resource used in special machines	ทรัพยากรที่ไม่เสถียรอย่างยิ่ง ใช้ในเครื่องจักรพิเศษ
 card_quantum_entangled_uranium_status_0		Entangling Uranium	กำลังพัวพันควอนตัมยูเรเนียม
@@ -2159,7 +2159,7 @@ card_fighter_jet_description		High in the sky	ทะยานสูงบนฟ�
 card_fighter_jet_status_0		Building a Fighter Jet	กำลังสร้างเครื่องบินขับไล่
 card_goblin_tank_name		Goblin Tank	รถถังก็อบลิน
 card_goblin_tank_description		Metal Madness	ความคลั่งไคล้แห่งเหล็กกล้า
-card_goblin_soldier_name		Goblin Commando	หน่วยคอมมานโดก็อบลิน
+card_goblin_soldier_name		Goblin Commando	ก็อบลินคอมมานโด
 card_goblin_soldier_description		Sneaky lil guy	เจ้าตัวแสบจอมย่องเบา
 card_soldier_name		Soldier	ทหาร
 card_soldier_description		Fights to keep the city safe!	ต่อสู้เพื่อปกป้องเมืองให้ปลอดภัย!
@@ -2397,7 +2397,7 @@ quest_cities_6_workers_text		Have 6 Workers	มีคนงาน 6 คน
 quest_cities_12_workers_text		Have 12 Workers	มีคนงาน 12 คน
 quest_cities_6_educated_workers_text		Have 6 Educated Workers	มีคนงานมีการศึกษา 6 คน
 quest_cities_genius_text		Educate a Genius	ฝึกฝนอัจฉริยะ
-quest_cities_full_container_text		Have a full Storage Container	มีตู้คอนเทนเนอร์เก็บของที่เต็ม
+quest_cities_full_container_text		Have a full Storage Container	เติมตู้เก็บของให้เต็ม
 quest_cities_conveyor_text		Use a Conveyor to move items	ใช้สายพานลำเลียงย้ายไอเทม
 quest_cities_collector_text		Use a Collector to collect cards	ใช้เครื่องดูดการ์ดเพื่อเก็บการ์ด
 quest_cities_card_cap_text		Increase your card cap	เพิ่มขีดจำกัดการ์ดของคุณ
@@ -2465,7 +2465,7 @@ card_hydroponic_farm_status_0		Constructing a Hydroponic Farm	กำลังส
 label_requirement_take_card_negative		Have fewer than [amount]x [card] in the city:	มี [card] ในเมืองน้อยกว่า [amount]x:
 label_requirement_take_dollars_on_top_negative		Has fewer than [amount] Money on top:	มีเงินอยู่ด้านบนน้อยกว่า [amount]:
 label_requirement_take_dollars_negative		Has less than [amount] Money in city:	มีเงินในเมืองน้อยกว่า [amount]:
-label_requirement_take_food_negative		Not able to consume [amount] food:	ไม่สามารถกินอาหารได้ [amount] หน่วย:
+label_requirement_take_food_negative		Not able to consume [amount] food:	บริโภคอาหาร [amount] หน่วยไม่ได้:
 label_requirement_has_housing_negative		Doesn't have housing:	ไม่มีที่อยู่อาศัย:
 label_requirement_has_energy_negative		Doesn't have Energy:	ไม่มีพลังงาน:
 label_requirement_worker_amount_met_negative		Doesn't have Workers:	ไม่มีคนงาน:
@@ -2513,7 +2513,7 @@ card_slums_status_0		Turning into Slums	กำลังกลายเป็น�
 card_copper_deposit_name		Copper Deposit	แหล่งแร่ทองแดง
 card_copper_deposit_description		Contains Copper Ore	มีแร่ทองแดงอยู่ภายใน
 card_copper_deposit_status		Collecting Copper Ore	กำลังเก็บแร่ทองแดง
-card_iron_deposit_cities_name		Iron Deposit	แหล่งแร่เหล็ก
+card_iron_deposit_cities_name		Iron Deposit	สายแร่เหล็ก
 card_iron_deposit_cities_description		Contains Iron Ore	มีแร่เหล็กอยู่ภายใน
 card_iron_deposit_cities_status		Collecting Iron Ore	กำลังเก็บแร่เหล็ก
 card_solar_panel_name		Solar Panel	แผงโซลาร์เซลล์
@@ -2540,7 +2540,7 @@ card_recycling_center_description_long		Removes pollution from the city. Current
 card_overflowing_recycling_center_name		Overflowing Recycling Center	ศูนย์รีไซเคิลล้นทะลัก
 card_overflowing_recycling_center_description		It's still pretty gross	ก็ยังน่าขยะแขยงอยู่ดี
 blueprint_citiesironbar_name		Iron Bar	แท่งเหล็ก
-quest_cities_storage_text		Build a Storage Container	สร้างตู้คอนเทนเนอร์เก็บของ
+quest_cities_storage_text		Build a Storage Container	สร้างตู้เก็บของ
 blueprint_copper_bar_status		Making Copper Bar	กำลังทำแท่งทองแดง
 card_merch_name		Merch	สินค้าที่ระลึก
 card_merch_description		Fans go wild!	แฟนคลับคลั่งไคล้สุดๆ!
