@@ -1,0 +1,7 @@
+{
+  "LanguageName": "ภาษาไทย",
+  "ColumnName": "Thai",
+  "LocalizationFile": "localization.tsv",
+  "FontAssetBundle": "kanit_thai.bundle",
+  "FontAssetName": "Kanit-Regular SDF"
+}

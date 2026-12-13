@@ -1,0 +1,10 @@
+{
+  "id": "stacklands_thai",
+  "name": "Thai Language (ภาษาไทย)",
+  "author": "somenoe",
+  "version": "0.1.0",
+  "description": "Open-source Thai language pack for Stacklands with bundled Kanit font.",
+  "dependencies": [
+    "NBKRedSpy.NewLanguageLoader"
+  ]
+}

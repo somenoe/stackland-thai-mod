@@ -1,0 +1,11 @@
+Term	Notes	English	Thai
+label_play	Main menu play button	Play	เล่น
+label_continue	Main menu continue button	Continue	เล่นต่อ
+label_options	Main menu options button	Options	ตั้งค่า
+label_quit	Main menu quit button	Quit	ออกเกม
+label_language	Language selector label	Language	ภาษา
+label_paused	Pause overlay title	Paused	หยุดชั่วคราว
+label_resume	Pause menu resume button	Resume	เล่นต่อ
+card_villager_name	Base villager card name	Villager	ชาวบ้าน
+card_coin_name	Currency card name	Coin	เหรียญ
+card_wood_name	Basic wood resource card	Wood	ไม้
