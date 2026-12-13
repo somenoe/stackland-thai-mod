@@ -16,7 +16,7 @@ Stacklands filters the Ideas list in `GameScreen.KnowledgeMatchesSearch`. Before
 - Non-Thai searches fall through to the original game logic unchanged.
 
 ### Rebuilding `StacklandsThaiFont.dll`
-If you modify `src/StacklandsThaiFont/ThaiFontMod.cs`, rebuild the DLL (for example with Podman/Docker and the .NET 8 SDK) and copy it into `mod/`:
+If you modify `src/StacklandsThaiFont/ThaiFontMod.cs`, rebuild the DLL and copy it into `mod/`. See [`docs/publishing.md`](publishing.md#1-compile-the-c-font-loader-when-c-code-changes) for building directly with a local .NET SDK, or use Podman/Docker with the .NET 8 SDK:
 
 ```bash
 podman run --rm \

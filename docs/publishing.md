@@ -17,7 +17,7 @@ By default, `StacklandsThaiFont.csproj` references Stacklands' managed assemblie
 ```
 ~/.local/share/Steam/steamapps/common/Stacklands/Stacklands_Data/Managed
 ```
-If Stacklands is installed elsewhere, override the path with `-p:StacklandsManagedDir=/path/to/Stacklands_Data/Managed`.
+If Stacklands is installed elsewhere, override the path with `-p:StacklandsManagedDir=/path/to/Stacklands_Data/Managed`. If you do not have the .NET SDK installed locally, see [`docs/thai-search-and-linux.md`](thai-search-and-linux.md#rebuilding-stacklandsthaifontdll) for a Podman/Docker container build command.
 
 ### 2. Build the Distributable Mod Folder
 
@@ -61,7 +61,7 @@ Subscribe to **[Stacklands New Language Loader](https://steamcommunity.com/share
 - [ ] Stacked Thai marks are distinct: `พื้นฐาน` and `เนื้อย่าง` (`้` above `ื`), `สิทธิ์` (`์` above `ิ`), `ปลิ้น` (`้` above `ิ`), `กี่` (`่` above `ี`), and `น้ำ` (`้` above the dot in `ำ`).
 - [ ] Card titles, descriptions, and button labels fit cleanly without awkward overflow.
 - [ ] Placeholders and rich-text tags (`[count]`, `<one>/<other>`, `<color=...>`, etc.) render properly with no raw markup leaked to the UI.
-- [ ] Check `Player.log` for mod loading, TSV parsing, or AssetBundle errors:
+- [ ] Check `Player.log` for mod loading, TSV parsing, or font plugin (`StacklandsThaiFont`) errors:
   - **Windows:** `%AppData%\..\LocalLow\sokpop\Stacklands\Player.log`
   - **Linux / Proton:** `~/.local/share/Steam/steamapps/compatdata/1948280/pfx/drive_c/users/steamuser/AppData/LocalLow/sokpop/Stacklands/Player.log`
 
@@ -80,7 +80,7 @@ Before uploading or updating the mod on Steam Workshop:
   python3 tools/validate_tsv.py source/thai.tsv --strict
   ```
 - [ ] Confirm `mod/StacklandsThaiFont.dll` and `mod/Kanit-Regular.ttf` are present and up to date.
-- [ ] Confirm `fonts/OFL.txt` (SIL Open Font License 1.1 attribution for Kanit) is included in the built package.
+- [ ] Confirm `mod/OFL.txt` (SIL Open Font License 1.1 attribution for Kanit, mirrored from `fonts/OFL.txt`) is included in the built package.
 - [ ] Bump `version` in `mod/manifest.json` following semantic versioning.
 - [ ] Build a clean package (`python3 tools/build_mod.py --out dist/stacklands_thai`) and verify it in-game using the checklist above.
 - [ ] On the Steam Workshop item page, set **Stacklands New Language Loader** (`3022323444`) as a **Required Item**.

@@ -1,6 +1,8 @@
-# Building the Thai Font AssetBundle (`kanit_thai.bundle`)
+# Building the Thai Font AssetBundle (`kanit_thai.bundle`) *(Legacy)*
 
-Stacklands renders UI and card text with **TextMeshPro (TMP)**. Because the base game's bundled fonts do not include Thai glyphs, this mod loads a custom TextMeshPro SDF font AssetBundle (`mod/kanit_thai.bundle`) at runtime.
+> **Note (Legacy):** The mod no longer uses a Unity AssetBundle (`mod/kanit_thai.bundle`). It now loads `mod/Kanit-Regular.ttf` directly at runtime via the C# plugin `StacklandsThaiFont.dll` (`src/StacklandsThaiFont/`). See [`docs/publishing.md`](publishing.md#1-compile-the-c-font-loader-when-c-code-changes) for the current build workflow. This document is kept for historical reference.
+
+Stacklands renders UI and card text with **TextMeshPro (TMP)**. Because the base game's bundled fonts do not include Thai glyphs, the original approach loaded a custom TextMeshPro SDF font AssetBundle (`mod/kanit_thai.bundle`) at runtime.
 
 Follow the steps below to generate `mod/kanit_thai.bundle` using **Kanit** (SIL OFL 1.1).
 
