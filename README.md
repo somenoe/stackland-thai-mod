@@ -32,6 +32,13 @@ Build the mod package:
 python3 tools/build_mod.py
 ```
 
+## Documentation
+
+- [docs/glossary.md](docs/glossary.md) — Thai translation glossary and terminology guidelines.
+- [docs/font-bundle.md](docs/font-bundle.md) — Building the Kanit TextMeshPro font AssetBundle.
+- [docs/nll-schema.md](docs/nll-schema.md) — New Language Loader mod structure and TSV schema.
+- [docs/publishing.md](docs/publishing.md) — Local testing and Steam Workshop publishing checklist.
+
 ## Contributing & Licensing
 
 Contributions to translations, tooling, and documentation are welcome via pull requests and issues.
