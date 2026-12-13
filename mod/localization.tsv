@@ -13,7 +13,7 @@ card_berry_name		Berry	เบอร์รี
 card_berrybush_description		A bush with delicious berries in it	พุ่มไม้ที่มีเบอร์รีแสนอร่อย
 card_berrybush_name		Berry Bush	พุ่มเบอร์รี
 card_berrybush_status		Picking Berry Bush	กำลังเก็บเบอร์รีจากพุ่ม
-card_bone_description		Fact: a skeleton consists of many of these	รู้ไหม? โครงกระดูกมีกระดูกแบบนี้ตั้งหลายชิ้น
+card_bone_description		Fact: a skeleton consists of many of these	รู้หรือไม่: เอากระดูกแบบนี้มาต่อกันหลาย ๆ ชิ้นก็ได้โครงกระดูกแล้ว
 card_bone_name		Bone	กระดูก
 card_brick_description		A strong building material	วัสดุก่อสร้างที่แข็งแรง
 card_brick_name		Brick	อิฐ
@@ -42,7 +42,7 @@ card_egg_description		Can't be eaten raw: thanks salmonella	กินดิบ�
 card_egg_name		Egg	ไข่
 card_explorer_description		Very fast at exploring Locations, but slightly slower at other tasks	สำรวจสถานที่ได้เร็วมาก แต่ทำงานอื่นช้าลงเล็กน้อย
 card_explorer_name		Explorer	นักสำรวจ
-card_farm_description		An advanced building for growing Food	สิ่งก่อสร้างขั้นสูงสำหรับเพาะปลูก
+card_farm_description		An advanced building for growing Food	ฟาร์มสำหรับเพาะปลูกขั้นสูง
 card_farm_name		Farm	ฟาร์ม
 card_flint_description		Used to start fires	ใช้สำหรับจุดไฟ
 card_flint_name		Flint	หินเหล็กไฟ
@@ -112,7 +112,7 @@ card_plank_description		A strong building material	วัสดุก่อส�
 card_plank_name		Plank	ไม้กระดาน
 card_poop_description		It looks stinky	ดูท่าทางจะเหม็นนะ
 card_poop_name		Poop	มูลสัตว์
-card_potato_description		Smooth and starchy, but should be cooked first	เนื้อเนียนอุดมด้วยแป้ง แต่ควรปรุงสุกก่อนกิน
+card_potato_description		Smooth and starchy, but should be cooked first	เนื้อเนียน มีแป้งเยอะ แต่ต้องทำให้สุกก่อนกินนะ
 card_potato_name		Potato	มันฝรั่ง
 card_quarry_description		An unlimited resource of Stone	แหล่งผลิตหินไม่จำกัด
 card_quarry_name		Quarry	เหมืองหิน
@@ -130,13 +130,13 @@ card_sawmill_description		Quickly turns Wood into Planks	เปลี่ยน�
 card_sawmill_name		Sawmill	โรงเลื่อย
 card_shed_description		Increases your Card Cap by 4	เพิ่มขีดจำกัดการ์ดอีก 4 ใบ
 card_shed_name		Shed	โรงเก็บของ
-card_skeleton_description		A monster consisting of a set of bones	มอนสเตอร์ที่ประกอบขึ้นจากกองกระดูก
+card_skeleton_description		A monster consisting of a set of bones	มอนสเตอร์ที่มีแต่กระดูก
 card_skeleton_name		Skeleton	โครงกระดูก
 card_slime_description		3 small slimes in a trench coat	สไลม์ตัวเล็ก 3 ตัวแอบอยู่ในเสื้อโค้ต
 card_slime_name		Slime	สไลม์
 card_small_slime_description		A goodie-filled goo	เมือกยืด ๆ ที่ซ่อนของดีไว้ข้างใน
 card_small_slime_name		Small Slime	สไลม์ตัวเล็ก
-card_soil_description		A simple and slow way of growing Food	ใช้เพาะปลูกได้ง่าย ๆ แต่โตช้าหน่อย
+card_soil_description		A simple and slow way of growing Food	ปลูกพืชได้ง่าย ๆ แต่ต้องรอโตนานหน่อย
 card_soil_name		Soil	ดิน
 card_spear_description		Stick with a pointy end	กิ่งไม้ที่มีปลายแหลม
 card_spear_name		Spear	หอก
@@ -155,7 +155,7 @@ card_temple_description		An important place of worship. It needs a mysterious ar
 card_temple_name		Temple	วิหาร
 card_travelling_cart_description		Give me 5 Coins and I'll give you a Card!	จ่ายมา 5 เหรียญ แล้วฉันจะให้การ์ด 1 ใบ!
 card_travelling_cart_name		Travelling Cart	เกวียนพ่อค้า
-card_treasure_chest_description		It's locked	ถูกล็อกอยู่
+card_treasure_chest_description		It's locked	ล็อกอยู่
 card_treasure_chest_name		Treasure Chest	หีบสมบัติ
 card_tree_description		Made of Wood and Sticks	ประกอบขึ้นจากไม้และกิ่งไม้
 card_tree_name		Tree	ต้นไม้
@@ -231,7 +231,7 @@ label_card_not_found		Card not yet found	ยังไม่พบการ์ด
 label_cardopedia	The in-game encyclopedia for cards	Cardopedia	สารานุกรมการ์ด
 label_cards_found		[found]/[total] Cards Found	พบการ์ด [found]/[total] ใบ
 label_cards_infobox		Your current maximum amount of Cards is [max_card_count]. You have [card_count] [cardicon] (does not include Coins)	ขีดจำกัดการ์ดสูงสุดปัจจุบันของคุณคือ [max_card_count] ใบ คุณมี [card_count] [cardicon] (ไม่นับเหรียญ)
-label_cards_infobox_warning		You have too many [cardicon]. Get rid of Cards or you'll have to sell Cards at the end of the Moon!	คุณมี [cardicon] มากเกินไป ลดจำนวนการ์ดลง ไม่งั้นจะต้องขายการ์ดตอนสิ้นวัน!
+label_cards_infobox_warning		You have too many [cardicon]. Get rid of Cards or you'll have to sell Cards at the end of the Moon!	[cardicon] เกินขีดจำกัดแล้ว! ลดจำนวนการ์ดลง ไม่งั้นต้องขายทิ้งตอนสิ้นวัน!
 label_clear_save		Clear Save	ล้างข้อมูลเซฟ
 label_clear_save_confirm		Are you sure you want to clear your save?	คุณแน่ใจหรือไม่ว่าต้องการล้างข้อมูลเซฟ?
 label_coin_infobox_text		The total amount of Coins you have	จำนวนเหรียญทั้งหมดที่คุณมี
@@ -316,7 +316,7 @@ label_undiscovered_cards		<one>1 undiscovered Card<other>[count] undiscovered Ca
 label_well_done		Well done!	ทำได้ดีมาก!
 label_yes		Yes	ใช่
 label_you_killed_the_demon		You killed the Demon!	คุณสังหารปีศาจได้แล้ว!
-label_you_reached_moon		You reached Moon [moon]	คุณเล่นมาถึงวันที่ [moon]
+label_you_reached_moon		You reached Moon [moon]	เล่นมาถึงวันที่ [moon]
 pack_a_new_world_text	Name of your first Card Pack	A New World	โลกใบใหม่
 pack_cuisine_text	Name of a Card Pack related to Cooking	Curious Cuisine	ครัวชวนชิม
 pack_explorers_text	Name of a Card Pack related to Exploring	Explorers	เหล่านักสำรวจ
@@ -339,7 +339,7 @@ quest_cook_meat_text		Cook Raw Meat	ย่างเนื้อดิบ
 quest_cook_omelette_text		Cook an Omelette	ทำออมเล็ต
 quest_create_brickyard_text		Build a Brickyard	สร้างโรงทำอิฐ
 quest_create_lumbercamp_text		Build a Lumber Camp	สร้างค่ายตัดไม้
-quest_create_offspring_text		Create Offspring	มีทายาท
+quest_create_offspring_text		Create Offspring	มีลูก
 quest_create_quarry_text		Build a Quarry	สร้างเหมืองหิน
 quest_create_shed_text		Build a Shed	สร้างโรงเก็บของ
 quest_explore_forest_text		Explore a Forest	สำรวจป่า
@@ -387,7 +387,7 @@ card_bottle_of_water_description		A transparent bottle filled with transparent l
 card_bottle_of_water_name		Bottle of Water	ขวดน้ำ
 card_captain_description		An expert in naval travel, sails off faster	ผู้เชี่ยวชาญการเดินเรือ ออกเรือได้เร็วขึ้น
 card_captain_name		Captain	กัปตัน
-card_cathedral_description		An important place of worship. It needs a relic.	สถานที่สักการะอันสำคัญ ต้องการวัตถุโบราณ
+card_cathedral_description		An important place of worship. It needs a relic.	สถานที่สักการะสำคัญ ต้องใช้วัตถุโบราณ
 card_cathedral_name		Cathedral	มหาวิหาร
 card_cave_description		Pirates used to keep their Treasure Maps in these..	โจรสลัดเคยซ่อนแผนที่สมบัติไว้ในนี้...
 card_cave_name		Cave	ถ้ำ
@@ -446,7 +446,7 @@ card_fishing_spot_name		Fishing Spot	จุดตกปลา
 card_fishing_spot_status		Fishing	กำลังตกปลา
 card_friendly_pirate_description		It has joined your side	เข้าร่วมฝ่ายของคุณแล้ว
 card_friendly_pirate_name		Friendly Pirate	โจรสลัดเป็นมิตร
-card_frigate_description		Can carry 25 Cards. Needs a Villager to start sailing. Can't carry Buildings	บรรทุกได้ 25 การ์ด ต้องมีชาวบ้านจึงจะออกเรือได้ บรรทุกสิ่งก่อสร้างไม่ได้
+card_frigate_description		Can carry 25 Cards. Needs a Villager to start sailing. Can't carry Buildings	บรรทุกการ์ดได้ 25 ใบ ต้องมีชาวบ้านถึงจะออกเรือได้ ขนสิ่งก่อสร้างไม่ได้
 card_frigate_name		Frigate	เรือฟริเกต
 card_glass_description		A transparent resource	ทรัพยากรโปร่งใส
 card_glass_name		Glass	แก้ว
@@ -499,7 +499,7 @@ card_raw_fish_description		It's slippery	ลื่นมาก
 card_raw_fish_name		Raw Fish	ปลาดิบ
 card_rope_description		Long and fibrous	ยาวและเหนียว
 card_rope_name		Rope	เชือก
-card_rowboat_description		Can carry 1 Card. Needs a Villager to start sailing. Can't carry Buildings	บรรทุกได้ 1 การ์ด ต้องมีชาวบ้านจึงจะออกเรือได้ บรรทุกสิ่งก่อสร้างไม่ได้
+card_rowboat_description		Can carry 1 Card. Needs a Villager to start sailing. Can't carry Buildings	บรรทุกการ์ดได้ 1 ใบ ต้องมีชาวบ้านถึงจะออกเรือได้ ขนสิ่งก่อสร้างไม่ได้
 card_rowboat_name		Rowboat	เรือพาย
 card_sacred_chest_description		It needs a Sacred Key to be opened	ต้องใช้กุญแจศักดิ์สิทธิ์ในการเปิด
 card_sacred_chest_name		Sacred Chest	หีบศักดิ์สิทธิ์
@@ -528,7 +528,7 @@ card_shell_chest_description		A chest that can hold Shells	หีบสำหร
 card_shell_chest_name		Shell Chest	หีบเปลือกหอย
 card_shell_description		The main currency on the Island	สกุลเงินหลักบนเกาะ
 card_shell_name		Shell	เปลือกหอย
-card_sloop_description		Can carry 10 Cards. Needs a Villager to start sailing. Can't carry Buildings	บรรทุกได้ 10 การ์ด ต้องมีชาวบ้านจึงจะออกเรือได้ บรรทุกสิ่งก่อสร้างไม่ได้
+card_sloop_description		Can carry 10 Cards. Needs a Villager to start sailing. Can't carry Buildings	บรรทุกการ์ดได้ 10 ใบ ต้องมีชาวบ้านถึงจะออกเรือได้ ขนสิ่งก่อสร้างไม่ได้
 card_sloop_name		Sloop	เรือใบสลูป
 card_smelter_description		Processes various materials by smelting them	แปรรูปวัสดุต่าง ๆ ด้วยการหลอม
 card_smelter_name		Smelter	เตาหลอม
@@ -549,7 +549,7 @@ card_tentacle_name		Tentacle	หนวดหมึก
 card_tiger_description		A very strong cat	แมวที่แข็งแกร่งมาก
 card_tiger_name		Tiger	เสือ
 card_trained_monkey_description		Can help you out with chores. Turns back into a normal Monkey at the end of the Moon	ช่วยทำงานต่าง ๆ ได้ จะกลับเป็นลิงธรรมดาเมื่อสิ้นวัน
-card_trained_monkey_name		Trained Monkey	ลิงฝึกแล้ว
+card_trained_monkey_name		Trained Monkey	ลิงแสนรู้
 card_treasure_map_description		X marks the spot. Needs to be searched with a Villager	กากบาทคือจุดซ่อนสมบัติ ต้องให้ชาวบ้านออกค้นหา
 card_treasure_map_name		Treasure Map	แผนที่สมบัติ
 card_treasure_map_status		Looking for Treasure	กำลังตามหาสมบัติ
@@ -618,7 +618,7 @@ label_everyone_on_island_dead_text		Your cards will stay here for when you retur
 label_island_intro_1		Welcome to the Island	ยินดีต้อนรับสู่เกาะ
 label_island_intro_2		While at the Island you won't have to take care of the Mainland	ระหว่างอยู่บนเกาะ คุณไม่ต้องดูแลแผ่นดินใหญ่
 label_island_intro_3		You can go back to the Mainland at any time using the Rowboat	คุณกลับไปแผ่นดินใหญ่ได้ทุกเมื่อด้วยเรือพาย
-label_island_intro_4		The Rowboat can only carry a single card - other Boats allow you to bring more cards back and forth	เรือพายบรรทุกได้แค่การ์ดเดียว เรือลำอื่นจะขนการ์ดไปกลับได้มากขึ้น
+label_island_intro_4		The Rowboat can only carry a single card - other Boats allow you to bring more cards back and forth	เรือพายขนการ์ดได้แค่ใบเดียว ถ้าจะขนไปมาทีละหลายใบก็ใช้เรือลำอื่น
 label_island_intro_5		If all your Villagers die, you will be returned to the Mainland	หากชาวบ้านของคุณตายหมด คุณจะถูกส่งกลับไปยังแผ่นดินใหญ่
 label_island_intro_6		Good luck!	ขอให้โชคดี!
 label_island_intro_pack_text		You got a pack for beating the Demon	คุณได้รับซองการ์ดจากการปราบปีศาจ
@@ -706,7 +706,7 @@ questgroup_other		Other	อื่น ๆ
 questgroup_resources		Ways and Means	ทรัพยากรและวิถีทาง
 questgroup_starter		Welcome	ยินดีต้อนรับ
 questgroup_survival		Longevity	การอยู่รอด
-rumor_eel_bait_description		When using a Fish Trap, Banana can be used to catch Eel	เมื่อใช้กับดักปลา สามารถใช้กล้วยเป็นเหยื่อจับปลาไหลทะเลได้
+rumor_eel_bait_description		When using a Fish Trap, Banana can be used to catch Eel	ใช้กล้วยเป็นเหยื่อในกับดักปลาเพื่อจับปลาไหลทะเล
 rumor_eel_bait_name		Eel Bait	เหยื่อปลาไหล
 rumor_island_description		Gold and Glass can be found on the Island	สามารถพบทองคำและแก้วได้บนเกาะ
 rumor_island_name		The Island	เกาะสวรรค์
@@ -771,8 +771,8 @@ language_chinese		Chinese	จีน
 language_japanese		Japanese	ญี่ปุ่น
 language_korean		Korean	เกาหลี
 label_progress_stored		Progress will be saved	ความคืบหน้าจะถูกบันทึกไว้
-label_go_to_island_prompt		Are you sure you want to travel to the Island? This will first end the current Moon and feed your Villagers	แน่ใจหรือไม่ว่าต้องการเดินทางไปยังเกาะ? การทำเช่นนี้จะสิ้นสุดวันปัจจุบันและให้อาหารชาวบ้านก่อน
-label_return_to_mainland_prompt		Are you sure you want to travel back to the Mainland? This will first end the current Moon and feed your Villagers	แน่ใจหรือไม่ว่าต้องการเดินทางกลับแผ่นดินใหญ่? การทำเช่นนี้จะสิ้นสุดวันปัจจุบันและให้อาหารชาวบ้านก่อน
+label_go_to_island_prompt		Are you sure you want to travel to the Island? This will first end the current Moon and feed your Villagers	จะเดินทางไปเกาะเลยไหม? ก่อนออกเรือ เกมจะข้ามไปช่วงสิ้นวันและให้อาหารชาวบ้าน
+label_return_to_mainland_prompt		Are you sure you want to travel back to the Mainland? This will first end the current Moon and feed your Villagers	จะกลับแผ่นดินใหญ่เลยไหม? ก่อนออกเรือ เกมจะข้ามไปช่วงสิ้นวันและให้อาหารชาวบ้าน
 label_not_enough_food_before_sailing		You need to have enough Food for your Villagers before you can sail off	คุณต้องมีอาหารเพียงพอสำหรับชาวบ้านก่อนจึงจะออกเรือได้
 idea_growth_status_11		Growing Seaweed	กำลังปลูกสาหร่ายทะเล
 card_market_description		Can be used to sell Cards for more than usual	ใช้ขายการ์ดในราคาที่สูงกว่าปกติได้
@@ -863,7 +863,7 @@ card_helmet_description		It goes on top of your head. Great for cycling	เอ�
 card_helmet_name		Helmet	หมวกเหล็ก
 card_horned_helmet_description		Useful for strong headbuts	เหมาะสำหรับเอาหัวโขกแรง ๆ
 card_horned_helmet_name		Horned Helmet	หมวกมีเขา
-card_iron_shield_description		A strong defense against hard blows	ป้องกันการโจมตีหนักหน่วงได้อย่างแข็งแกร่ง
+card_iron_shield_description		A strong defense against hard blows	กันการโจมตีหนัก ๆ ได้ดี
 card_iron_shield_name		Iron Shield	โล่เหล็ก
 card_kraken_tooth_axe_description		Left for the tooth fairy, you took it instead	ทิ้งไว้ให้นางฟ้าฟันน้ำนม แต่คุณกลับหยิบมาแทน
 card_kraken_tooth_axe_name		Kraken Tooth Axe	ขวานเขี้ยวคราเคน
@@ -879,7 +879,7 @@ card_magic_broom_description		You took it from some Old Lady	คุณไปย�
 card_magic_broom_name		Magic Broom	ไม้กวาดวิเศษ
 card_magic_dust_description		It looks like glitter	ดูเหมือนกากเพชรเลย
 card_magic_dust_name		Magic Dust	ผงเวทมนตร์
-card_magic_ring_description		Once it slides on your finger it grants you magic powers	เมื่อสวมลงบนนิ้วจะมอบพลังเวทมนตร์ให้คุณ
+card_magic_ring_description		Once it slides on your finger it grants you magic powers	แค่สวมแหวนก็ใช้เวทมนตร์ได้
 card_magic_ring_name		Magic Ring	แหวนเวทมนตร์
 card_magic_staff_description		A long, enchanted rod	ไม้เท้ายาวที่ลงอาคมไว้
 card_magic_staff_name		Magic Staff	คทาเวทมนตร์
@@ -895,7 +895,7 @@ card_miner_description		Way faster at harvesting Rock, Gold & Iron	ขุดห�
 card_miner_name		Miner	คนงานเหมือง
 card_morning_star_description		Spikes on a stick	ลูกตุ้มหนามติดด้ามไม้
 card_morning_star_name		Morning Star	ลูกตุ้มหนาม
-card_mosquito_description		He even hates himself	แม้แต่มันเองยังเกลียดตัวเองเลย
+card_mosquito_description		He even hates himself	ขนาดตัวเองยังเกลียดเลย
 card_mosquito_name		Mosquito	ยุง
 card_ninja_description		Silent and deadly	เงียบเชียบและอันตรายถึงชีวิต
 card_ninja_name		Ninja	นินจา
@@ -1082,7 +1082,7 @@ quest_wear_bunny_hat_text		Make a Villager wear a Rabbit Hat	ให้ชาว�
 quest_wear_crab_scale_armor_text		Make a Villager wear Crab Scale Armor	ให้ชาวบ้านสวมเกราะกระดองปู
 questgroup_equipment		Strengthen Up	เสริมความแกร่ง
 questgroup_forest_mainquest		The Dark Forest	ป่ามืด
-rumor_combat_description		Some attack types are stronger against others. For example, Melee beats Magic!	การโจมตีแต่ละประเภทมีทางได้เปรียบกัน เช่น การโจมตีระยะประชิดได้เปรียบเวทมนตร์!
+rumor_combat_description		Some attack types are stronger against others. For example, Melee beats Magic!	การโจมตีบางแบบชนะทางอีกแบบ เช่น ระยะประชิดชนะทางเวทมนตร์!
 rumor_combat_name		Combat	การต่อสู้
 specialhit_bleeding_long		[chance]% chance to Bleed [target]	โอกาส [chance]% ทำให้ [target] เลือดไหล
 specialhit_crit_long		[chance]% chance to do a Critical Hit on [target]	โอกาส [chance]% โจมตีคริติคอลใส่ [target]
@@ -1110,7 +1110,7 @@ target_randomfriendly		random friendly	พวกพ้องแบบสุ่�
 target_self		self	ตนเอง
 target_target		target	เป้าหมาย
 cardtype_humans		Villagers	ชาวบ้าน
-label_food_infobox		Every Moon you need [required_food_count] [foodicon] to feed your Villagers. You currently have [food_count] [foodicon]	ทุกวันคุณต้องใช้ [required_food_count] [foodicon] เพื่อให้อาหารชาวบ้าน ตอนนี้คุณมี [food_count] [foodicon]
+label_food_infobox		Every Moon you need [required_food_count] [foodicon] to feed your Villagers. You currently have [food_count] [foodicon]	ชาวบ้านต้องกิน [required_food_count] [foodicon] ต่อวัน ตอนนี้มี [food_count] [foodicon]
 label_food_infobox_warning		Get [foodicon] so you won't lose your Villagers!	รีบหา [foodicon] เพื่อไม่ให้เสียชาวบ้านไป!
 label_starving_humans		<one>There is not enough Food.. 1 Villager will starve of Hunger<other>There is not enough Food.. [count] Villagers will starve of Hunger	<one>อาหารไม่เพียงพอ.. ชาวบ้าน 1 คนจะอดตาย<other>อาหารไม่เพียงพอ.. ชาวบ้าน [count] คนจะอดตาย
 card_tuna_description		Chunky fish	ปลาตัวอ้วนแน่น
@@ -1167,7 +1167,7 @@ card_conveyor_description		Lifts cards from one place to another	ยกการ
 card_conveyor_status		Lifting [resource]	กำลังยก [resource]
 idea_conveyor_status_0		Building a Crane	กำลังสร้างเครนยกของ
 card_hotpot_name		Hotpot	หม้อไฟ
-card_hotpot_description		A replenishable source of Food that your Villagers can eat from. Add Food and they'll eat from it at the end of the Moon!	แหล่งอาหารแบบเติมได้ให้ชาวบ้านกิน เติมอาหารลงไป แล้วพวกเขาจะมากินตอนสิ้นวัน!
+card_hotpot_description		A replenishable source of Food that your Villagers can eat from. Add Food and they'll eat from it at the end of the Moon!	หม้อที่เติมอาหารได้เรื่อย ๆ ใส่อาหารลงไปแล้วชาวบ้านจะมากินตอนสิ้นวัน!
 idea_hotpot_status_0		Building a Hotpot	กำลังสร้างหม้อไฟ
 card_trash_can_name		Dustbin	ถังขยะ
 card_trash_can_description		Allows you to get rid of cards you don't want anymore	ช่วยให้คุณกำจัดการ์ดที่ไม่ต้องการแล้วได้
@@ -1185,7 +1185,7 @@ card_slaughter_house_name		Butchery	โรงชำแหละ
 card_slaughter_house_description		Sends animals on vacation	ส่งสัตว์ไปพักร้อน
 idea_slaughterhouse_status_0		Building a Butchery	กำลังสร้างโรงชำแหละ
 card_wishing_well_name		Wishing Well	บ่อน้ำอธิษฐาน
-card_wishing_well_description_long		<one>It gives you a wish for every [count] coins. You currently have [amount] wish<other>It gives you a wish for every [count] coins. You currently have [amount] wishes	<one>ได้รับคำอธิษฐาน 1 ข้อต่อ [count] เหรียญ ตอนนี้มีคำอธิษฐาน [amount] ข้อ<other>ได้รับคำอธิษฐาน 1 ข้อต่อ [count] เหรียญ ตอนนี้มีคำอธิษฐาน [amount] ข้อ
+card_wishing_well_description_long		<one>It gives you a wish for every [count] coins. You currently have [amount] wish<other>It gives you a wish for every [count] coins. You currently have [amount] wishes	<one>หยอด [count] เหรียญเพื่อขอพร 1 ข้อ ตอนนี้ขอพรได้ [amount] ข้อ<other>หยอด [count] เหรียญเพื่อขอพร 1 ข้อ ตอนนี้ขอพรได้ [amount] ข้อ
 card_wishing_well_wish_1		Aah! My first wish	อา! คำอธิษฐานแรกของฉัน
 card_wishing_well_wish_2		I'm feeling lucky!	รู้สึกดวงดีจัง!
 card_wishing_well_wish_5		Oh happy days!	ช่างเป็นวันที่แสนสุข!
@@ -1265,8 +1265,8 @@ card_fisher_name_young		Young Fisher	ชาวประมงวัยเยา�
 card_fisher_name_old		Old Fisher	ชาวประมงชรา
 card_friendly_pirate_name_young		Young Friendly Pirate	โจรสลัดเป็นมิตรวัยเยาว์
 card_friendly_pirate_name_old		Old Friendly Pirate	โจรสลัดเป็นมิตรชรา
-card_trained_monkey_name_young		Young Trained Monkey	ลิงฝึกแล้ววัยเยาว์
-card_trained_monkey_name_old		Old Trained Monkey	ลิงฝึกแล้วชรา
+card_trained_monkey_name_young		Young Trained Monkey	ลิงแสนรู้วัยเด็ก
+card_trained_monkey_name_old		Old Trained Monkey	ลิงแสนรู้วัยชรา
 card_jester_name_young		Young Jester	ตัวตลกหลวงวัยเยาว์
 card_jester_name_old		Old Jester	ตัวตลกหลวงชรา
 label_youtube_dlc_title		Cursed Worlds - early access	โลกต้องสาป - เล่นล่วงหน้า
@@ -1329,7 +1329,7 @@ card_corpse_remove		Burying Corpse	กำลังฝังศพ
 card_crown_description		Pretend to be a Royal	แกล้งทำตัวเป็นราชนิกุล
 card_crown_name		Crown	มงกุฎ
 card_crown_status_0		Making a Crown	กำลังสร้างมงกุฎ
-card_curse_happiness_description		Your Villagers need Happiness every [month] moons.	ชาวบ้านของคุณต้องการความสุขทุกๆ [month] วัน
+card_curse_happiness_description		Your Villagers need Happiness every [month] moons.	ชาวบ้านต้องการความสุขทุก [month] วัน
 card_death_curse_description		Death, but no taxes. Villagers grow old and get sick.	มีความตาย แต่ไม่มีภาษี ชาวบ้านจะแก่ตัวลงและเจ็บป่วยได้
 card_death_curse_name		Curse of Death	คำสาปแห่งความตาย
 card_death_recipe_description		Offering Raw Meat at the Altar will summon a spirit	การถวายเนื้อดิบที่แท่นบูชาจะอัญเชิญวิญญาณออกมา
@@ -1386,7 +1386,7 @@ card_happiness_description		A single unit of Happiness. It keeps Villagers happy
 card_happiness_name		Happiness	ความสุข
 card_happiness_recipe_description		Offering Charcoal at the Altar will summon a spirit	การถวายถ่านไม้ที่แท่นบูชาจะอัญเชิญวิญญาณออกมา
 card_happiness_recipe_name		World of Sadness	โลกแห่งความเศร้า
-card_happiness_spirit_description		From a far away world where Villagers get sad	มาจากโลกอันแสนไกล ที่ซึ่งชาวบ้านรู้สึกเศร้าได้
+card_happiness_spirit_description		From a far away world where Villagers get sad	มาจากโลกไกลโพ้นที่ชาวบ้านเศร้าเป็น
 card_happiness_spirit_name		Spirit of Sadness	วิญญาณแห่งความเศร้า
 card_herbal_tea_description		Makes you feel better	ช่วยให้รู้สึกดีขึ้น
 card_herbal_tea_name		Herbal Tea	ชาสมุนไพร
@@ -1411,7 +1411,7 @@ card_kitten_name		Kitten	ลูกแมว
 card_merchant_description		Selling a Dragon Egg for 100 Coins!	ขายไข่มังกรในราคา 100 เหรียญ!
 card_merchant_description_2		Selling a Dragon Egg for 100 Coins! Still needs [coinsNeeded] Coins.	ขายไข่มังกรในราคา 100 เหรียญ! ยังขาดอีก [coinsNeeded] เหรียญ
 card_merchant_name		Merchant	พ่อค้า
-card_museum_description		Turns Resources into Happiness, for each new Resource it's given	เปลี่ยนทรัพยากรชนิดใหม่แต่ละอย่างที่ได้รับให้เป็นความสุข
+card_museum_description		Turns Resources into Happiness, for each new Resource it's given	สร้างความสุขเมื่อใส่ทรัพยากรชนิดที่ยังไม่เคยใส่
 card_museum_name		Museum	พิพิธภัณฑ์
 card_museum_status_0		Building a Museum	กำลังสร้างพิพิธภัณฑ์
 card_naming_stone_description		No more forgetting who's who!	หมดปัญหาจำไม่ได้ว่าใครเป็นใคร!
@@ -1452,11 +1452,11 @@ card_paper_status_0		Making Paper	กำลังทำกระดาษ
 card_petting_zoo_description		Generates Happiness for every Animal on top of it	สร้างความสุขตามจำนวนสัตว์ที่วางอยู่ด้านบน
 card_petting_zoo_name		Petting Zoo	ลานสัมผัสสัตว์
 card_petting_zoo_status_0		Building a Petting Zoo	กำลังสร้างลานสัมผัสสัตว์
-card_petting_zoo_status_active		Petting Animals	กำลังลูบหัวสัตว์
+card_petting_zoo_status_active		Petting Animals	กำลังลูบเล่นกับสัตว์
 card_pizza_description		Hell yeah	สุดยอดไปเลย
 card_pizza_name		Pizza	พิซซ่า
 card_pizza_status_0		Making Pizza	กำลังทำพิซซ่า
-card_plague_mask_description		You can't get Sick	ทำให้คุณไม่ป่วย
+card_plague_mask_description		You can't get Sick	ใส่แล้วไม่ป่วย
 card_plague_mask_name		Plague Mask	หน้ากากกันโรค
 card_plague_mask_status_0		Making a Plague Mask	กำลังทำหน้ากากกันโรค
 card_poop_cant_sell		You can't sell Poop when the Curse of Death is active	ไม่สามารถขายมูลสัตว์ได้ขณะที่คำสาปแห่งความตายยังมีผลอยู่
@@ -1481,7 +1481,7 @@ card_royal_banquet_name		Royal Banquet	งานเลี้ยงหลวง
 card_royal_banquet_status_0		Preparing a Royal Banquet	กำลังเตรียมงานเลี้ยงหลวง
 card_royal_crown_description		Gives you strength and makes you greedy	มอบพลังให้คุณ แต่ก็ทำให้คุณโลภมากขึ้น
 card_royal_crown_name		Royal Crown	มงกุฎหลวง
-card_royal_description	nog even over nadenken	A spoiled brat	เอาแต่ใจเพราะถูกตามใจจนเสียนิสัย
+card_royal_description	nog even over nadenken	A spoiled brat	จอมเอาแต่ใจ
 card_royal_description_demand_2		He demands that you bring him a Dragon Egg. Come back to him when you have it. 	เขาต้องการให้คุณนำไข่มังกรมาให้ กลับมาหาเขาเมื่อคุณหามาได้แล้ว
 card_royal_guard_description		Will give their life for the Royal	พร้อมสละชีพเพื่อราชนิกุล
 card_royal_guard_name		Royal Guard	ทหารองครักษ์
@@ -1544,7 +1544,7 @@ card_wine_status_0		Making Wine	กำลังหมักไวน์
 card_winter_coat_description		Wonderful in winter	อุ่นสบายสุดๆ ในฤดูหนาว
 card_winter_coat_name		Winter Coat	เสื้อโค้ตกันหนาว
 card_winter_coat_status_0		Making Winter Coat	กำลังตัดเย็บเสื้อโค้ตกันหนาว
-card_wishing_well_description		It grants you a wish for every [count] coins.	ได้รับคำอธิษฐาน 1 ข้อต่อ [count] เหรียญ
+card_wishing_well_description		It grants you a wish for every [count] coins.	หยอด [count] เหรียญเพื่อขอพร 1 ข้อ
 card_wool_dress_description		A dress to impress	ชุดกระโปรงสวยสะกดตา
 card_wool_dress_name		Fancy Dress	ชุดกระโปรงหรู
 card_wool_dress_status_0		Making a Fancy Dress	กำลังตัดเย็บชุดกระโปรงหรู
@@ -1559,7 +1559,7 @@ cursetype_greed		Greed	ความโลภ
 cursetype_happiness		Happiness	ความสุข
 cutscene_death_end_text_0		I see you unlocked a new pack!	ข้าเห็นว่าเจ้าปลดล็อกซองการ์ดใหม่แล้ว!
 cutscene_death_end_text_1		I heard that this pack contains the fix for my curse	ข้าได้ยินมาว่าซองนี้มีวิธีแก้คำสาปของข้าอยู่
-cutscene_death_middle_text_0		Looks like a Villager died of old age	ดูเหมือนจะมีชาวบ้านจากไปด้วยความชราคนหนึ่งนะ
+cutscene_death_middle_text_0		Looks like a Villager died of old age	ดูเหมือนชาวบ้านคนหนึ่งจะแก่ตายแล้วนะ
 cutscene_death_middle_text_1		It's always sad to see it happen. He is safe with me.	น่าเศร้าเสมอที่เห็นเรื่องแบบนี้ เขาอยู่กับข้าอย่างปลอดภัยแล้ว
 cutscene_death_middle_text_2		Be sure to get some new Villagers before they all die	อย่าลืมหาชาวบ้านใหม่มาเพิ่มก่อนที่พวกเขาจะตายหมดล่ะ
 cutscene_greed_end_text_0		A Dragon Egg? I hope he's ready for what's about to come	ไข่มังกรงั้นรึ? ข้าหวังว่าเขาจะพร้อมรับมือกับสิ่งที่จะตามมานะ
@@ -1634,7 +1634,7 @@ label_change_board_disabled_title		Travel disabled	ไม่สามารถ�
 label_clicktodrag_enabled		Easy dragging	ลากการ์ดแบบง่าย
 label_clicktodrag_tooltip		Allows you to drag cards with a right click.#Right click once to start dragging and right click again to stop dragging.	ช่วยให้คุณลากการ์ดได้ด้วยการคลิกขวา#คลิกขวาหนึ่งครั้งเพื่อเริ่มลาก และคลิกขวาอีกครั้งเพื่อวาง
 label_death_intro_1		Welcome to the World of Death	ยินดีต้อนรับสู่โลกแห่งความตาย
-label_death_intro_2		Every few moons, our Villagers grow up	ทุกๆ ไม่กี่วัน ชาวบ้านของเราจะเติบโตขึ้น
+label_death_intro_2		Every few moons, our Villagers grow up	พอผ่านไปไม่กี่วัน ชาวบ้านก็จะโตขึ้นอีกขั้น
 label_death_intro_3		After turning old, we pass away..	เมื่อแก่ชราลง เราก็จะจากไป..
 label_death_intro_4		We can also get sick, if there's too much poop around	เรายังป่วยได้ด้วย หากมีมูลสัตว์อยู่รอบๆ มากเกินไป
 label_death_intro_5		Can you lift our curse?	เจ้าช่วยลบล้างคำสาปของเราได้ไหม?
@@ -1851,7 +1851,7 @@ statuseffect_angry_name		Angry	โกรธ
 statuseffect_anxious_description		Decreases work speed a lot	ลดความเร็วในการทำงานลงอย่างมาก
 statuseffect_anxious_lore		They feel ill at ease	พวกเขารู้สึกไม่สบายใจ
 statuseffect_anxious_name		Anxious	วิตกกังวล
-statuseffect_demand_description		Demands new cards every few moons	เรียกร้องการ์ดใหม่ทุกๆ ไม่กี่วัน
+statuseffect_demand_description		Demands new cards every few moons	คอยเรียกเอาการ์ดใหม่ทุกสองสามวัน
 statuseffect_demand_lore		Always wants more	อยากได้เพิ่มเสมอ
 statuseffect_demand_name		Greedy	โลภมาก
 statuseffect_sick_description		Does [damage] damage every [time]	สร้างความเสียหาย [damage] ทุกๆ [time]
@@ -1879,7 +1879,7 @@ card_ore_deposit_description		Deposits Ore	แหล่งสะสมแร่
 card_worker_name		Worker	คนงาน
 card_educated_worker_name		Educated Worker	คนงานมีการศึกษา
 card_worker_description		Working 9 to 5	ทำงานเก้าโมงถึงห้าโมงเย็น
-card_educated_worker_description		Work smarter, not harder	ทำงานอย่างฉลาด ไม่ใช่แค่หนัก
+card_educated_worker_description		Work smarter, not harder	ใช้สมองมากขึ้น จะได้ไม่ต้องเหนื่อยกว่าเดิม
 card_lumber_deposit_name		Lumber Deposit	แหล่งไม้ซุง
 card_lumber_deposit_description		Lumbers in numbers	ไม้ซุงมากมายมหาศาล
 card_ore_deposit_status		Mining Ore	กำลังขุดแร่
@@ -1932,7 +1932,7 @@ card_plastic_name		Plastic	พลาสติก
 card_plastic_description		Will be everywhere before you even know it	จะมีอยู่ทุกหนทุกแห่งก่อนที่คุณจะรู้ตัวเสียอีก
 card_plastic_status_0		Making Plastic	กำลังผลิตพลาสติก
 label_worker_inventory		Workers	คนงาน
-label_wellbeing		Wellbeing	ความเป็นอยู่ที่ดี
+label_wellbeing		Wellbeing	ความเป็นอยู่
 card_gravel_deposit_name		Gravel Deposit	แหล่งกรวด
 card_gravel_deposit_description		A deposit of Gravel	แหล่งสะสมกรวด
 card_gravel_deposit_status		Gathering Gravel	กำลังเก็บกรวด
@@ -1960,7 +1960,7 @@ quest_cities_open_pack_text		Open your first Cities Pack	เปิดซอง�
 quest_cities_make_shack_text		Make a Shack to house your Workers	สร้างกระท่อมเพื่อให้คนงานอยู่อาศัย
 questgroup_cities_starter		Start your City	เริ่มต้นเมืองของคุณ
 label_wellbeing_infobox_miserable		The citizens are miserable! Turn things around, or lose the city...	ชาวเมืองกำลังทุกข์ทรมาน! รีบพลิกสถานการณ์ มิฉะนั้นจะสูญเสียเมืองนี้...
-label_wellbeing_infobox_unhappy		The citizens are unhappy! Get your wellbeing up by building landmarks	ชาวเมืองไม่มีความสุข! เพิ่มความเป็นอยู่ที่ดีด้วยการสร้างแลนด์มาร์ก
+label_wellbeing_infobox_unhappy		The citizens are unhappy! Get your wellbeing up by building landmarks	ชาวเมืองไม่มีความสุข! สร้างแลนด์มาร์กเพื่อเพิ่มแต้มความเป็นอยู่
 label_wellbeing_infobox_euphoric		The citizens are euphoric!	ชาวเมืองมีความสุขล้นเปี่ยม!
 label_wellbeing_infobox_happy		The citizens are happy	ชาวเมืองมีความสุข
 label_wellbeing_infobox_normal		The citizens are neutral	ชาวเมืองรู้สึกเฉยๆ
@@ -1980,7 +1980,7 @@ label_city_state_normal		Normal	ปกติ
 label_city_state_unhappy		Unhappy	ไม่มีความสุข
 label_city_state_miserable		Miserable	ทุกข์ทรมาน
 label_city_state_gameover		Game Over	จบเกม
-statuseffect_homeless_description		This Worker is homeless. Give it a home before the end of the moon in order to not lose wellbeing	คนงานนี้ไร้บ้าน หาที่อยู่ให้ก่อนสิ้นวันเพื่อไม่ให้สูญเสียความเป็นอยู่ที่ดี
+statuseffect_homeless_description		This Worker is homeless. Give it a home before the end of the moon in order to not lose wellbeing	คนงานคนนี้ไม่มีบ้าน หาที่อยู่ให้ก่อนสิ้นวัน ไม่งั้นจะเสียแต้มความเป็นอยู่
 statuseffect_homeless_lore		On the streets...	เร่ร่อนข้างถนน...
 statuseffect_homeless_name		Homeless	ไร้บ้าน
 card_lightning_status		Smelting Ores	กำลังหลอมแร่
@@ -2041,14 +2041,14 @@ card_gravel_pit_status_0		Constructing a Gravel Pit	กำลังสร้า�
 card_gravel_pit_status		Mining Gravel	กำลังขุดกรวด
 card_ore_mine_status		Mining Ore	กำลังขุดแร่
 card_automatic_resources_rumor_name		Extraction	การสกัดทรัพยากร
-card_automatic_resources_rumor_description		Combine a Deposit, Factory Parts and a Worker.##For example, doing this with a Lumber Deposit will make a Tree Plantation	รวมแหล่งทรัพยากร ชิ้นส่วนโรงงาน และคนงานเข้าด้วยกัน##ตัวอย่างเช่น การทำเช่นนี้กับแหล่งไม้ซุงจะสร้างสวนป่า
+card_automatic_resources_rumor_description		Combine a Deposit, Factory Parts and a Worker.##For example, doing this with a Lumber Deposit will make a Tree Plantation	ซ้อนการ์ดแหล่งทรัพยากร ชิ้นส่วนโรงงาน และคนงานเข้าด้วยกัน##ถ้าใช้แหล่งไม้ซุง ก็จะได้สวนป่า
 cutscene_cities_first_moon_title		A moon has passed	หนึ่งวันผ่านไป
-cutscene_cities_first_moon_text_0		The first moon has passed and the city's wellbeing has been updated	วันแรกผ่านไปแล้ว และความเป็นอยู่ที่ดีของเมืองได้รับการอัปเดตแล้ว
-cutscene_cities_first_moon_text_1		Your goal is to increase the city's wellbeing. Don't let it get too low or you will lose the city...	เป้าหมายของคุณคือการเพิ่มความเป็นอยู่ที่ดีของเมือง อย่าปล่อยให้ต่ำเกินไป มิฉะนั้นคุณจะสูญเสียเมืองนี้...
+cutscene_cities_first_moon_text_0		The first moon has passed and the city's wellbeing has been updated	ผ่านวันแรกแล้ว มาดูแต้มความเป็นอยู่ล่าสุดของเมืองกัน
+cutscene_cities_first_moon_text_1		Your goal is to increase the city's wellbeing. Don't let it get too low or you will lose the city...	เป้าหมายคือเพิ่มแต้มความเป็นอยู่ของเมือง อย่าปล่อยให้ลดลงต่ำเกินไป ไม่งั้นเมืองจะล่มสลาย...
 label_end_of_moon_cities_gained		You have gained [amount] [icon] this moon	คุณได้รับ [amount] [icon] ในวันนี้
 label_end_of_moon_cities_same		Your [icon] stayed the same this moon	[icon] ของคุณคงที่ในวันนี้
 label_end_of_moon_cities_lost		You have lost [amount] [icon] this moon	คุณสูญเสีย [amount] [icon] ในวันนี้
-label_end_of_moon_cities_wellbeing		Wellbeing	ความเป็นอยู่ที่ดี
+label_end_of_moon_cities_wellbeing		Wellbeing	ความเป็นอยู่
 label_dollar		Money	เงิน
 label_dollar_infobox		You currently have [amount] [icon]	ขณะนี้คุณมี [amount] [icon]
 label_requirement_take_card		Has [amount]x [card] in city:	มี [card] x[amount] ในเมือง:
@@ -2096,7 +2096,7 @@ cutscene_cities_landfill_overflow_text_1		You will not be able to use it for a w
 card_overflowing_landfill_name		Overflowing Landfill	บ่อฝังกลบขยะล้น
 card_overflowing_landfill_description		It's kinda gross	ค่อนข้างน่าขยะแขยงเลยทีเดียว
 card_storage_container_name_override		[resource] Container	ตู้เก็บ [resource]
-card_storage_container_description_long		A Container containing [amount] [resource]	ตู้ที่บรรจุ [resource] จำนวน [amount]
+card_storage_container_description_long		A Container containing [amount] [resource]	ในตู้มี [resource] อยู่ [amount] หน่วย
 cutscene_cities_disaster_title		Uh oh!	แย่แล้ว!
 cutscene_cities_disaster_text_0		A disaster just happened	เพิ่งเกิดภัยพิบัติขึ้น
 cutscene_cities_disaster_text_1		Disasters will influence your game in different ways	ภัยพิบัติจะส่งผลต่อเกมของคุณในรูปแบบต่างๆ
@@ -2122,10 +2122,10 @@ card_ufo_event_name		Crashed UFO	ยูเอฟโอตก
 card_ufo_event_description		The government tried hiding it	รัฐบาลพยายามปกปิดเรื่องนี้ไว้
 cutscene_cities_event_ufo_title		Crash	ยานตก
 cutscene_cities_event_ufo_text_0		It's an unidentified crashed object...	มันคือวัตถุไม่ทราบชนิดที่ตกลงมา...
-cutscene_cities_event_ufo_text_1		Maybe you can figure out some of its technology...	บางทีคุณอาจถอดรหัสเทคโนโลยีของมันได้บางส่วน...
+cutscene_cities_event_ufo_text_1		Maybe you can figure out some of its technology...	ลองแกะดูสิ เผื่อจะเข้าใจว่าเทคโนโลยีในยานทำงานยังไง...
 card_quantum_entangled_uranium_name		Quantum Matter	สสารควอนตัม
 card_quantum_entangled_uranium_description		A highly unstable resource used in special machines	ทรัพยากรที่ไม่เสถียรอย่างยิ่ง ใช้ในเครื่องจักรพิเศษ
-card_quantum_entangled_uranium_status_0		Entangling Uranium	กำลังพัวพันควอนตัมยูเรเนียม
+card_quantum_entangled_uranium_status_0		Entangling Uranium	กำลังทำให้ยูเรเนียมพัวพันเชิงควอนตัม
 statuseffect_dissolving_description		This resource will dissolve over time	ทรัพยากรนี้จะสลายตัวไปตามกาลเวลา
 statuseffect_dissolving_lore		It's highly unstable	มันไม่เสถียรอย่างมาก
 statuseffect_dissolving_name		Dissolving	กำลังสลายตัว
@@ -2168,7 +2168,7 @@ card_barrack_name		Barracks	ค่ายทหาร
 card_barrack_description		Military building that turns Workers into Soldiers and produces vehicles	สิ่งก่อสร้างทางทหารที่ฝึกคนงานให้เป็นทหารและผลิตยานพาหนะ
 card_barrack_status_0		Constructing a Barracks	กำลังสร้างค่ายทหาร
 label_cities_game_over_title		City in Ruins	เมืองล่มสลาย
-label_cities_game_over_text		Oh no, the city's wellbeing has dropped to zero	แย่แล้ว ความเป็นอยู่ที่ดีของเมืองลดลงเหลือศูนย์
+label_cities_game_over_text		Oh no, the city's wellbeing has dropped to zero	แย่แล้ว แต้มความเป็นอยู่ของเมืองเหลือ 0 แล้ว
 label_cities_game_over_text_1		The city is in ruins... Unfortunately, this city is lost	เมืองพังพินาศแล้ว... น่าเสียดายที่เมืองนี้สูญสิ้นแล้ว
 card_toy_name		Toy	ของเล่น
 card_toy_description		Lightyears ahead of the competition	ล้ำหน้าคู่แข่งไปหลายปีแสง
@@ -2192,12 +2192,12 @@ quest_cities_remove_trash_text		Remove the Trash	กำจัดขยะ
 quest_cities_harvest_grain_text		Harvest Grain to feed your Workers	เก็บเกี่ยวธัญพืชเพื่อเลี้ยงคนงาน
 label_requirement_worker_amount_met		Has Workers:	มีคนงาน:
 card_dollar_split		Splitting Money	กำลังแบ่งเงิน
-cutscene_cities_wellbeing_20_title		Wellbeing News	ข่าวความเป็นอยู่ที่ดี
-cutscene_cities_wellbeing_20_text		The city's wellbeing is getting higher.	ความเป็นอยู่ที่ดีของเมืองกำลังสูงขึ้น
-cutscene_cities_wellbeing_20_text_1		Be careful though, as higher wellbeing will cause Goblins to attack!	แต่ระวังไว้ด้วย เพราะความเป็นอยู่ที่ดีที่สูงขึ้นจะดึงดูดให้พวกก็อบลินมาโจมตี!
-cutscene_cities_wellbeing_10_title		Wellbeing Critical	ความเป็นอยู่ที่ดีเข้าขั้นวิกฤต
-cutscene_cities_wellbeing_10_text		The city's wellbeing is reaching a critical state	ความเป็นอยู่ที่ดีของเมืองกำลังเข้าสู่ภาวะวิกฤต
-cutscene_cities_wellbeing_10_text_1		When your wellbeing gets to 0, the city will fall	เมื่อความเป็นอยู่ที่ดีลดลงเหลือ 0 เมืองจะล่มสลาย
+cutscene_cities_wellbeing_20_title		Wellbeing News	ข่าวความเป็นอยู่ของเมือง
+cutscene_cities_wellbeing_20_text		The city's wellbeing is getting higher.	แต้มความเป็นอยู่ของเมืองกำลังเพิ่มขึ้น
+cutscene_cities_wellbeing_20_text_1		Be careful though, as higher wellbeing will cause Goblins to attack!	แต่ระวังไว้ แต้มความเป็นอยู่ยิ่งสูง ก็ยิ่งดึงดูดให้ก็อบลินมาโจมตี!
+cutscene_cities_wellbeing_10_title		Wellbeing Critical	ความเป็นอยู่เข้าขั้นวิกฤต
+cutscene_cities_wellbeing_10_text		The city's wellbeing is reaching a critical state	ความเป็นอยู่ของเมืองกำลังเข้าขั้นวิกฤต
+cutscene_cities_wellbeing_10_text_1		When your wellbeing gets to 0, the city will fall	ถ้าแต้มความเป็นอยู่เหลือ 0 เมืองจะล่มสลาย
 label_sellbox_cities_title		Export Cards	ส่งออกการ์ด
 label_sellbox_cities_description		Drag cards here to export them for Money	ลากการ์ดมาที่นี่เพื่อส่งออกแลกเงิน
 label_sell_cities		Export	ส่งออก
@@ -2301,7 +2301,7 @@ label_info_worker_space_text_1		Build more housing to avoid losing wellbeing.	�
 cutscene_cities_first_energy_title		Energy Usage	การใช้พลังงาน
 cutscene_cities_first_energy_text_0		You need to connect this building to the grid if you want to use it	คุณต้องเชื่อมต่อสิ่งก่อสร้างนี้เข้ากับโครงข่ายไฟฟ้าหากต้องการใช้งาน
 cutscene_cities_first_energy_text_1		Go to the Energy View using the dropdown at the top of the screen	ไปที่มุมมองพลังงานโดยใช้เมนูแบบเลื่อนลงด้านบนของหน้าจอ
-cutscene_cities_first_energy_text_2		In this view you can connect energy producers to energy consumers. Here's an example of a producer	ในมุมมองนี้ คุณสามารถเชื่อมต่อแหล่งผลิตพลังงานเข้ากับจุดใช้พลังงานได้ นี่คือตัวอย่างของแหล่งผลิตพลังงาน
+cutscene_cities_first_energy_text_2		In this view you can connect energy producers to energy consumers. Here's an example of a producer	ในมุมมองนี้ ต่อสายจากแหล่งผลิตพลังงานไปยังจุดที่ต้องใช้ได้เลย นี่คือตัวอย่างแหล่งผลิตพลังงาน
 cutscene_cities_first_energy_text_3		Try connecting them by dragging one of the connectors	ลองลากขั้วต่อเชื่อมเข้าหากันดูสิ
 cutscene_cities_first_energy_text_4		That's it! Make sure you always have enough energy producers!	เยี่ยมเลย! อย่าลืมดูแลให้มีแหล่งผลิตพลังงานเพียงพออยู่เสมอ!
 card_goblin_war_ship_name		Goblin War Ship	เรือรบก็อบลิน
@@ -2347,9 +2347,9 @@ cutscene_cities_start_title		Welcome to your city	ยินดีต้อนร
 cutscene_cities_start_text_0		Hi there, and welcome to the modern city! I am the City Advisor.	สวัสดี ยินดีต้อนรับสู่เมืองยุคใหม่! ฉันคือที่ปรึกษาเมือง
 cutscene_cities_start_text_1		I’ll come by every once in a while to help you manage your city	ฉันจะแวะมาเป็นระยะเพื่อช่วยคุณบริหารเมือง
 cutscene_cities_start_text_3		Good luck!	ขอให้โชคดี!
-statuseffect_depleted_description		The farm is depleted and needs to be watered	ฟาร์มดินเสื่อมและต้องรดน้ำ
+statuseffect_depleted_description		The farm is depleted and needs to be watered	ดินในฟาร์มแห้งแล้ว ต้องรดน้ำ
 statuseffect_depleted_lore		Dry dirt	ดินแห้งผาก
-statuseffect_depleted_name		Depleted	ดินเสื่อม
+statuseffect_depleted_name		Depleted	ดินแห้ง
 card_rumor_genius_name		Eureka!	ยูเรก้า!
 quest_cities_unlock_oil_text		Unlock the Black Gold pack	ปลดล็อกซองทองคำสีดำ
 card_pack_sale_name		Pack Sale	ลดราคาซองการ์ด
@@ -2391,8 +2391,8 @@ quest_cities_lose_wellbeing_text		Lose your first wellbeing point	เสีย�
 quest_cities_gain_wellbeing_text		Gain your first wellbeing point	ได้รับแต้มความเป็นอยู่ครั้งแรก
 quest_cities_gain_5_wellbeing_text		Gain 5 wellbeing points in a moon	ได้รับแต้มความเป็นอยู่ 5 แต้มในหนึ่งวัน
 quest_cities_lose_5_wellbeing_text		Lose 5 wellbeing points in a moon	เสียแต้มความเป็นอยู่ 5 แต้มในหนึ่งวัน
-quest_cities_40_wellbeing_text		Reach 40 wellbeing	มีค่าความเป็นอยู่ถึง 40
-quest_cities_max_wellbeing_text		Max out your wellbeing	เพิ่มค่าความเป็นอยู่จนเต็ม
+quest_cities_40_wellbeing_text		Reach 40 wellbeing	สะสมแต้มความเป็นอยู่ให้ถึง 40
+quest_cities_max_wellbeing_text		Max out your wellbeing	เพิ่มแต้มความเป็นอยู่ให้ถึงขีดสูงสุด
 quest_cities_6_workers_text		Have 6 Workers	มีคนงาน 6 คน
 quest_cities_12_workers_text		Have 12 Workers	มีคนงาน 12 คน
 quest_cities_6_educated_workers_text		Have 6 Educated Workers	มีคนงานมีการศึกษา 6 คน
@@ -2442,7 +2442,7 @@ card_steam_generator_description		Burns Lumber to generate Energy	เผาไ�
 card_steam_generator_status_0		Constructing a Burner Generator	กำลังสร้างเครื่องปั่นไฟเตาเผา
 cutscene_cities_wellbeing_30_text		Wow, the city looks amazing!	ว้าว เมืองดูยอดเยี่ยมมาก!
 cutscene_cities_wellbeing_30_text_1		A rumor is spreading around the city...	มีข่าวลือแพร่สะพัดไปทั่วเมือง...
-label_goblin_info		For each Goblin outside of conflict you will lose 1 wellbeing	ก็อบลินแต่ละตัวที่อยู่นอกการปะทะจะทำให้คุณเสียความเป็นอยู่ 1 แต้ม
+label_goblin_info		For each Goblin outside of conflict you will lose 1 wellbeing	เสียแต้มความเป็นอยู่ 1 แต้มต่อก็อบลิน 1 ตัวที่ไม่ได้อยู่ในการปะทะ
 card_laboratory_name		Laboratory	ห้องทดลอง
 card_laboratory_description		Where science is made	แหล่งกำเนิดวิทยาศาสตร์
 card_laboratory_status_0		Constructing a Laboratory	กำลังสร้างห้องทดลอง
@@ -2465,7 +2465,7 @@ card_hydroponic_farm_status_0		Constructing a Hydroponic Farm	กำลังส
 label_requirement_take_card_negative		Have fewer than [amount]x [card] in the city:	มี [card] ในเมืองน้อยกว่า [amount]x:
 label_requirement_take_dollars_on_top_negative		Has fewer than [amount] Money on top:	มีเงินอยู่ด้านบนน้อยกว่า [amount]:
 label_requirement_take_dollars_negative		Has less than [amount] Money in city:	มีเงินในเมืองน้อยกว่า [amount]:
-label_requirement_take_food_negative		Not able to consume [amount] food:	บริโภคอาหาร [amount] หน่วยไม่ได้:
+label_requirement_take_food_negative		Not able to consume [amount] food:	ใช้อาหารไม่ครบ [amount] หน่วย:
 label_requirement_has_housing_negative		Doesn't have housing:	ไม่มีที่อยู่อาศัย:
 label_requirement_has_energy_negative		Doesn't have Energy:	ไม่มีพลังงาน:
 label_requirement_worker_amount_met_negative		Doesn't have Workers:	ไม่มีคนงาน:
@@ -2479,9 +2479,9 @@ label_at_end_moon		At end of moon	เมื่อสิ้นวัน
 label_requirement_landmark_first_time		Landmark in city for first time:	แลนด์มาร์กในเมืองครั้งแรก:
 label_requirement_landmark_first_time_negative		Landmark in city (after first time):	แลนด์มาร์กในเมือง (หลังครั้งแรก):
 quest_cities_city_park_text		Build a City Park	สร้างสวนสาธารณะ
-quest_cities_30_wellbeing_text		Reach 30 wellbeing	มีค่าความเป็นอยู่ถึง 30
-quest_cities_20_wellbeing_text		Reach 20 wellbeing	มีค่าความเป็นอยู่ถึง 20
-quest_cities_50_wellbeing_text		Reach 50 wellbeing	มีค่าความเป็นอยู่ถึง 50
+quest_cities_30_wellbeing_text		Reach 30 wellbeing	สะสมแต้มความเป็นอยู่ให้ถึง 30
+quest_cities_20_wellbeing_text		Reach 20 wellbeing	สะสมแต้มความเป็นอยู่ให้ถึง 20
+quest_cities_50_wellbeing_text		Reach 50 wellbeing	สะสมแต้มความเป็นอยู่ให้ถึง 50
 quest_cities_disaster_text		Witness a Disaster	เผชิญภัยพิบัติ
 quest_cities_get_bar_text		Smelt some Ore	หลอมแร่
 quest_cities_get_uranium_text		Collect Uranium	เก็บยูเรเนียม
@@ -2504,7 +2504,7 @@ label_go_to_cities		Industrial Revolution	การปฏิวัติอุ�
 label_go_to_city_title		Stacklands 2000 - Industrial Revolution	Stacklands 2000 - การปฏิวัติอุตสาหกรรม
 label_go_to_city_text		Do you want to start the Industrial Revolution? You will leave the mainland, but you can always come back	คุณต้องการเริ่มการปฏิวัติอุตสาหกรรมหรือไม่? คุณจะออกจากแผ่นดินใหญ่ แต่สามารถกลับมาได้เสมอ
 label_cutscene_industrial_revolution_title		Start the Revolution	เริ่มการปฏิวัติ
-label_cutscene_industrial_revolution_text		Your food source is very stable - this leaves your Villagers free to focus on more advanced technology...	แหล่งอาหารของคุณมั่นคงมาก ทำให้ชาวบ้านมีเวลาหันไปพัฒนาเทคโนโลยีที่ก้าวหน้าขึ้น...
+label_cutscene_industrial_revolution_text		Your food source is very stable - this leaves your Villagers free to focus on more advanced technology...	ตอนนี้มีอาหารพออย่างสม่ำเสมอแล้ว ชาวบ้านเลยมีเวลาไปพัฒนาเทคโนโลยีที่ซับซ้อนขึ้น...
 label_cutscene_industrial_revolution_text_1		You've discovered the Industrial Revolution!	คุณค้นพบการปฏิวัติอุตสาหกรรมแล้ว!
 control_toggle_energy_view		Toggle view	สลับมุมมอง
 card_slums_name		Slums	สลัม
@@ -2586,14 +2586,14 @@ card_alien_status_0		Making an Alien	กำลังสร้างเอเล�
 cutscene_cities_villager_timemachine_title		Waah!	หวา!
 cutscene_cities_villager_timemachine_text_0		What is this place! 	ที่นี่ที่ไหนเนี่ย!
 cutscene_cities_villager_timemachine_text_1		My mind can comprehend this aaaah!	สมองฉันรับเรื่องนี้ไม่ไหวแล้ว อ๊าาา!
-card_rumor_genius_description		Educating an Educated Worker while having a wellbeing of 50 will create a Genius	ให้การศึกษาคนงานมีการศึกษาขณะที่ค่าความเป็นอยู่เต็ม 50 จะได้อัจฉริยะ
+card_rumor_genius_description		Educating an Educated Worker while having a wellbeing of 50 will create a Genius	เมื่อมีแต้มความเป็นอยู่ 50 แต้ม ให้คนงานมีการศึกษาเรียนเพิ่มอีกครั้ง แล้วจะได้อัจฉริยะ
 card_robot_worker_description		Worker made of metal - doesn't need Food!	คนงานที่ทำจากโลหะ ไม่ต้องกินอาหาร!
 card_academy_description		Used to educate your Workers	ใช้ให้การศึกษาแก่คนงานของคุณ
-card_stadium_description		Houses sports events for multiple moons	จัดงานแข่งขันกีฬาต่อเนื่องหลายวัน
+card_stadium_description		Houses sports events for multiple moons	ใช้จัดการแข่งขันกีฬาที่กินเวลาหลายวัน
 card_fossil_name		Fossil	ฟอสซิล
 card_fossil_description		Boney mess	กองกระดูกยุ่งเหยิง
-card_city_hall_description_long		Increases Card Cap by 2 for every 10 Money given to it. Can also be used to rename Workers.	เพิ่มขีดจำกัดการ์ด 2 ใบต่อเงินทุกๆ 10 ที่มอบให้ และใช้เปลี่ยนชื่อคนงานได้ด้วย
-card_city_hall_description		Increases Card Cap by 2 for every 10 Money given to it. Can also be used to rename Workers.	เพิ่มขีดจำกัดการ์ด 2 ใบต่อเงินทุกๆ 10 ที่มอบให้ และใช้เปลี่ยนชื่อคนงานได้ด้วย
+card_city_hall_description_long		Increases Card Cap by 2 for every 10 Money given to it. Can also be used to rename Workers.	ใส่เงินทุก 10 หน่วยจะเพิ่มขีดจำกัดการ์ด 2 ใบ ใช้เปลี่ยนชื่อคนงานได้ด้วย
+card_city_hall_description		Increases Card Cap by 2 for every 10 Money given to it. Can also be used to rename Workers.	ใส่เงินทุก 10 หน่วยจะเพิ่มขีดจำกัดการ์ด 2 ใบ ใช้เปลี่ยนชื่อคนงานได้ด้วย
 card_dino_name		T-Rex	ทีเร็กซ์
 card_dino_description		Big bad dino	ไดโนเสาร์ตัวเบิ้มสุดโหด
 card_dino_status_0		Fixing up a Fossil	กำลังประกอบฟอสซิล
@@ -2628,7 +2628,7 @@ label_energy_view_infobox		Select the current view	เลือกมุมม�
 quest_cities_pets_text		Have 5 Pets	มีสัตว์เลี้ยง 5 ตัว
 quest_cities_trex_text		Defeat the T-Rex	ปราบทีเร็กซ์
 quest_cities_aliens_text		Have 3 Aliens 	มีเอเลี่ยน 3 ตัว
-label_dino_laboratory		You are about to start a dangerous experiment, are you sure you want to do this?	คุณกำลังจะเริ่มการทดลองสุดอันตราย แน่ใจหรือไม่ว่าต้องการทำต่อ?
+label_dino_laboratory		You are about to start a dangerous experiment, are you sure you want to do this?	การทดลองนี้อันตรายมาก แน่ใจไหมว่าจะเริ่ม?
 label_start_dino		Start the experiment	เริ่มการทดลอง
 label_cancel_dino		Cancel the experiment	ยกเลิกการทดลอง
 card_filtered_junction_name		Filter Junction	ทางแยกแบบกรอง
