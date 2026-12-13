@@ -113,8 +113,8 @@ Canonical Thai terminology for the Stacklands Thai Language Mod. Translators sho
 
 | English | Thai | Notes |
 | --- | --- | --- |
-| Moon | เดือน | In-game day/cycle ("Moon 1" = "เดือนที่ 1") |
-| End of Moon | สิ้นเดือน | Feeding & card-limit phase |
+| Moon | วัน | In-game day/cycle ("Moon 1" = "วันที่ 1") |
+| End of Moon | สิ้นวัน | Feeding & card-limit phase |
 | Feed Villagers | ให้อาหารชาวบ้าน | End-of-moon feeding step |
 | Card Limit | ขีดจำกัดการ์ด | Max cards kept at End of Moon |
 | Starvation | อดตาย | Consequence of missing food |
