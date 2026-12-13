@@ -1,0 +1,20 @@
+# Build output
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Unity build artifacts
+unity/Library/
+unity/Temp/
+unity/Obj/
+unity/Logs/
+unity/UserSettings/
+*.csproj
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
