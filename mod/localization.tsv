@@ -1006,11 +1006,11 @@ label_debug_scenario_demon_lord	Does not need to be translated	Spawn the Demon L
 label_debug_scenario_island	Does not need to be translated	Go to the Island	ไปยังเกาะสวรรค์
 label_debug_scenario_kraken	Does not need to be translated	Spawn the Kraken	เสกคราเคน
 label_debug_scenario_witch_forest	Does not need to be translated	Go to witch forest	ไปยังป่าแม่มด
-label_debug_shortcut_copy	Does not need to be translated	Hover + C: Copy card	ชี้ + C: คัดลอกการ์ด
-label_debug_shortcut_delete	Does not need to be translated	Hover + R: Remove/kill card	ชี้ + R: ลบ/สังหารการ์ด
-label_debug_shortcut_heal	Does not need to be translated	Hover + H: heal card	ชี้ + H: ฟื้นฟูการ์ด
-label_debug_shortcut_progress	Does not need to be translated	Hover + Z: Complete progress	ชี้ + Z: เร่งความคืบหน้าให้เสร็จ
-label_debug_shortcut_status	Does not need to be translated	Hover + U: Remove status effects	ชี้ + U: ลบเอฟเฟกต์สถานะ
+label_debug_shortcut_copy	Does not need to be translated	Hover + C: Copy card	วางเมาส์เหนือการ์ดแล้วกด C เพื่อคัดลอก
+label_debug_shortcut_delete	Does not need to be translated	Hover + R: Remove/kill card	วางเมาส์เหนือการ์ดแล้วกด R เพื่อลบ/สังหาร
+label_debug_shortcut_heal	Does not need to be translated	Hover + H: heal card	วางเมาส์เหนือการ์ดแล้วกด H เพื่อฟื้นฟู
+label_debug_shortcut_progress	Does not need to be translated	Hover + Z: Complete progress	วางเมาส์เหนือการ์ดแล้วกด Z เพื่อเร่งให้เสร็จ
+label_debug_shortcut_status	Does not need to be translated	Hover + U: Remove status effects	วางเมาส์เหนือการ์ดแล้วกด U เพื่อลบเอฟเฟกต์สถานะ
 label_debug_shortcuts	Does not need to be translated	Shortcuts	ทางลัด
 label_debug_spawn_enemies	Does not need to be translated	Spawn Enemies	เสกศัตรู
 label_debug_toggle_no_food	Does not need to be translated	Not using Food: [on_off]	ไม่ใช้อาหาร: [on_off]
