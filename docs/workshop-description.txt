@@ -1,11 +1,11 @@
-ม็อดภาษาไทยสำหรับ Stacklands
+[h1]Mod ภาษาไทยสำหรับ Stacklands[/h1]
 [list]
 [*] แปลเมนู ชื่อการ์ด คำอธิบาย ภารกิจ และไอเดียเป็นภาษาไทย
 [*] สระกับวรรณยุกต์ไม่ทับกัน
 [*] ค้นหาเป็นภาษาไทยในหน้าไอเดียได้
 [/list]
 
-[h1]วิธีติดตั้ง[/h1]
+[h2]วิธีติดตั้ง[/h2]
 [olist]
 [*] กด [b]Subscribe[/b] ทั้งม็อดนี้และ [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3022323444]Stacklands New Language Loader[/url] ต้องลงทั้งสองตัวถึงจะเลือกภาษาไทยได้
 [*] เปิดเกม เข้าเมนู [b]Mods[/b] แล้วเปิดใช้ [b]New Language Loader[/b] กับ [b]Thai Language (ภาษาไทย)[/b]
@@ -13,10 +13,10 @@
 [*] ปิดเกมแล้วเปิดใหม่หนึ่งครั้งเพื่อให้เกมโหลดฟอนต์กับคำแปล
 [/olist]
 
-[h1]แจ้งคำแปลที่ควรแก้[/h1]
+[h2]พบคำแปลผิดหรือมีข้อเสนอแนะ?[/h2]
 [list]
 [*] คอมเมนต์บอกได้เลยว่าเจอที่การ์ดใบไหนหรือหน้าไหน ถ้ามีภาพหน้าจอแนบมาด้วยจะดีมาก
-[*] หรือจะเปิด Issue / ส่ง Pull Request ที่ GitHub: somenoe/stackland-thai-mod ก็ได้
+[*] หรือจะเปิด Issue / ส่ง Pull Request ที่ [url=https://github.com/somenoe/stackland-thai-mod]GitHub[/url] ก็ได้
 [/list]
 
 [i]ฟอนต์ Kanit เผยแพร่ภายใต้สัญญาอนุญาต SIL Open Font License 1.1[/i]
